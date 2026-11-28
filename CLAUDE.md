@@ -66,7 +66,7 @@ exists in both `en` and `fr`, `en`/`fr` have the same key set, and flags
 any key whose `index.html` text no longer matches the `en` value.
 
 ## Gotchas that break things (detail in the longer notes)
-- Photos: your portrait is `profile.jpg` and the hero picture is `users.jpg`, both in the repo root, each with a `.webp` twin the page shows first. Upload the new photo with the SAME file name (GitHub, Add file, Upload files); the "Make WebP copies" workflow rebuilds the twin. Alt text is hardcoded English in `index.html` (not in `js/i18n.js`). Recipe: `docs/common-edits.md` "Swap a photo".
+- Photos: your portrait is `profile.jpg` and the hero picture is `users.jpg`, both in the repo root, each with a `.webp` twin the page shows first. Upload the new photo with the SAME file name (GitHub, Add file, Upload files), same proportions (profile 892x910, users 1024x1024), under about 300 KB; the "Make WebP copies" workflow rebuilds the twin. Alt text is hardcoded English in `index.html` (not in `js/i18n.js`). Recipe: `docs/common-edits.md` "Swap a photo".
 - Prices: $60 online session, $65 in-home session, $275 Starter package, $500 Complete package, $35 per person group workshop. Recipe: `docs/common-edits.md` "Change a price".
 - Phone, email, prices and hours repeat in many places (meta, 6 JSON-LD blocks, `index.html`, `js/i18n.js` en+fr, `js/language.js`, `llms.txt`). Change them everywhere: `grep -rn "514-250-8491" index.html js/i18n.js js/language.js llms.txt`.
 - `js/bundle.js`, `css/styles.css`, `fr/index.html` and guide pages are generated: edit the sources and `scripts/articles_data.py`, never the output.
