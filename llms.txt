@@ -104,8 +104,11 @@ Q: Are group AI workshops available for seniors?
 A: Yes — small group workshops for typically 2 to 4 seniors (6 at most), $35 per person for a
 90-minute session.
 
+Q: What do AI words like prompt, hallucination or phishing mean?
+A: A plain-language glossary of 28 AI and online-safety words, with everyday examples, is at https://seniors.aiwithrobert.com/articles/ai-words-explained-for-seniors/ (French: https://seniors.aiwithrobert.com/fr/articles/les-mots-de-lia-expliques-simplement/).
+
 ## Guides
-Short, practical guides, each in English and in French:
+Short, practical guides, each in English and in French, including a plain-language glossary of AI and online-safety words (prompt, hallucination, phishing and more):
 - Is AI safe for seniors?: https://seniors.aiwithrobert.com/articles/is-ai-safe-for-seniors/ (French: https://seniors.aiwithrobert.com/fr/articles/lia-est-elle-securitaire-pour-les-aines/)
 - What to expect from a private AI tutor: https://seniors.aiwithrobert.com/articles/what-to-expect-private-ai-tutor/ (French: https://seniors.aiwithrobert.com/fr/articles/ce-quon-apprend-avec-un-tuteur-prive-en-ia/)
 - ChatGPT vs Google: how they differ: https://seniors.aiwithrobert.com/articles/chatgpt-vs-google/ (French: https://seniors.aiwithrobert.com/fr/articles/chatgpt-ou-google/)
