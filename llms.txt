@@ -110,6 +110,7 @@ Short, practical guides, each in English and in French:
 - What to expect from a private AI tutor: https://seniors.aiwithrobert.com/articles/what-to-expect-private-ai-tutor/ (French: https://seniors.aiwithrobert.com/fr/articles/ce-quon-apprend-avec-un-tuteur-prive-en-ia/)
 - ChatGPT vs Google: how they differ: https://seniors.aiwithrobert.com/articles/chatgpt-vs-google/ (French: https://seniors.aiwithrobert.com/fr/articles/chatgpt-ou-google/)
 - AI workshops for libraries, residences and community groups: https://seniors.aiwithrobert.com/articles/ai-workshops-for-libraries-and-community-groups/ (French: https://seniors.aiwithrobert.com/fr/articles/ateliers-ia-bibliotheques-groupes-communautaires/)
+- AI words explained in plain language: https://seniors.aiwithrobert.com/articles/ai-words-explained-for-seniors/ (French: https://seniors.aiwithrobert.com/fr/articles/les-mots-de-lia-expliques-simplement/)
 <!-- GUIDES:END -->
 
 ## Usage

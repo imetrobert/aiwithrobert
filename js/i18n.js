@@ -205,7 +205,7 @@ const translations = {
     'footer-rights':   'All rights reserved.',
     'footer-hub-link':   'AI with Robert main site',
     'footer-serving':  'Serving all of Montreal, including Côte Saint-Luc, Hampstead, NDG &amp; Westmount',
-    'footer-guides':   '<strong>Guides:</strong> <a href="/articles/is-ai-safe-for-seniors/">Is AI safe for seniors?</a> · <a href="/articles/what-to-expect-private-ai-tutor/">What to expect from a tutor</a> · <a href="/articles/chatgpt-vs-google/">ChatGPT vs Google</a> · <a href="/articles/ai-workshops-for-libraries-and-community-groups/">Workshops for groups</a>',
+    'footer-guides':   '<strong>Guides:</strong> <a href="/articles/is-ai-safe-for-seniors/">Is AI safe for seniors?</a> · <a href="/articles/what-to-expect-private-ai-tutor/">What to expect from a tutor</a> · <a href="/articles/chatgpt-vs-google/">ChatGPT vs Google</a> · <a href="/articles/ai-workshops-for-libraries-and-community-groups/">Workshops for groups</a> · <a href="/articles/ai-words-explained-for-seniors/">AI words explained</a>',
   },
 
   // ─────────────────────────────────────────────────────────────────────────
@@ -405,7 +405,7 @@ const translations = {
     'footer-rights':   'Tous droits réservés.',
     'footer-hub-link':   'Site principal AI with Robert',
     'footer-serving':  'Desservant tout Montréal, y compris Côte Saint-Luc, Hampstead, NDG &amp; Westmount',
-    'footer-guides':   '<strong>Guides :</strong> <a href="/fr/articles/lia-est-elle-securitaire-pour-les-aines/">L’IA est-elle sécuritaire?</a> · <a href="/fr/articles/ce-quon-apprend-avec-un-tuteur-prive-en-ia/">À quoi s’attendre avec un tuteur</a> · <a href="/fr/articles/chatgpt-ou-google/">ChatGPT ou Google</a> · <a href="/fr/articles/ateliers-ia-bibliotheques-groupes-communautaires/">Ateliers pour groupes</a>',
+    'footer-guides':   '<strong>Guides :</strong> <a href="/fr/articles/lia-est-elle-securitaire-pour-les-aines/">L’IA est-elle sécuritaire?</a> · <a href="/fr/articles/ce-quon-apprend-avec-un-tuteur-prive-en-ia/">À quoi s’attendre avec un tuteur</a> · <a href="/fr/articles/chatgpt-ou-google/">ChatGPT ou Google</a> · <a href="/fr/articles/ateliers-ia-bibliotheques-groupes-communautaires/">Ateliers pour groupes</a> · <a href="/fr/articles/les-mots-de-lia-expliques-simplement/">Les mots de l’IA</a>',
   }
 
 }; // end translations
