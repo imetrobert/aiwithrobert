@@ -144,7 +144,7 @@ def llms():
     p = ROOT / "llms.txt"; s = p.read_text(encoding="utf-8")
     s = re.sub(r"\n## Guides\n.*?<!-- GUIDES:END -->\n", "\n", s, flags=re.S)
     s = re.sub(r"\n{3,}", "\n\n", s)  # keep reruns idempotent (no blank-line creep)
-    lines = ["\n## Guides", "Short, practical guides, each in English and in French:"]
+    lines = ["\n## Guides", "Short, practical guides, each in English and in French, including a plain-language glossary of AI and online-safety words (prompt, hallucination, phishing and more):"]
     for a in ARTICLES:
         lines.append(f"- {a['en']['h1']}: {url('en', a)} (French: {url('fr', a)})")
     lines.append("<!-- GUIDES:END -->")
