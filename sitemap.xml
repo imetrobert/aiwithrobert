@@ -123,6 +123,26 @@
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
+
+  <url>
+    <loc>https://seniors.aiwithrobert.com/articles/ai-words-explained-for-seniors/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seniors.aiwithrobert.com/articles/ai-words-explained-for-seniors/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://seniors.aiwithrobert.com/fr/articles/les-mots-de-lia-expliques-simplement/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seniors.aiwithrobert.com/articles/ai-words-explained-for-seniors/"/>
+    <lastmod>2026-11-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://seniors.aiwithrobert.com/fr/articles/les-mots-de-lia-expliques-simplement/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seniors.aiwithrobert.com/articles/ai-words-explained-for-seniors/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://seniors.aiwithrobert.com/fr/articles/les-mots-de-lia-expliques-simplement/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seniors.aiwithrobert.com/articles/ai-words-explained-for-seniors/"/>
+    <lastmod>2026-11-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
   <!-- GUIDES:END -->
 
 </urlset>
