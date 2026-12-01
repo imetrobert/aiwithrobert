@@ -86,3 +86,5 @@ Read only the section you need (`grep -n '^## ' docs/reference.md`):
 - At-capacity mode (waitlist instead of inbound requests)
 - Contact form: saved copy (Inquiries)
 - Finding the right key fast
+
+Decisions and history (why things are the way they are; read only when asked why or before reversing a decision): `docs/HISTORY.md`.
