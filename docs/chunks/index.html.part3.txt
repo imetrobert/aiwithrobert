@@ -1,0 +1,147 @@
+[index.html lines 733-878; generated piece, edit index.html itself]
+
+    <section id="contact">
+        <div class="contact-container">
+            <div class="section-header">
+                <h2 data-i18n="contact-title">Contact</h2>
+                <p class="section-subtitle" data-cap="hide" data-i18n="contact-subtitle">Get AI tutoring and technology help in Montreal today. Fill out the form below or email me directly for personalized senior training.</p>
+            </div>
+            <div class="contact-info" data-cap="hide">
+                <h3 data-i18n="contact-heading">AI Tutoring &amp; Technology Training in Montreal &amp; Surrounding Areas</h3>
+                <p style="margin:1.5rem 0;">
+                    <a href="tel:514-250-8491" style="display:inline-flex;align-items:center;gap:0.8rem;font-size:2rem;font-weight:700;color:#1f77ae;text-decoration:none;padding:1.2rem 2rem;background:linear-gradient(135deg,#eaf5fc 0%,#cfe8f7 100%);border-radius:15px;border:3px solid #1f77ae;transition:all 0.3s;box-shadow:0 5px 20px rgba(31, 119, 174,0.2);">
+                        <svg class="icon icon-lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M21.5 16.9v2.6a2 2 0 0 1-2.2 2 19.5 19.5 0 0 1-8.5-3 19.2 19.2 0 0 1-5.9-5.9 19.5 19.5 0 0 1-3-8.5A2 2 0 0 1 3.9 2H6.5a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.9a2 2 0 0 1-.5 2.1L7.6 9.8a16 16 0 0 0 5.9 5.9l1.1-1.1a2 2 0 0 1 2.1-.5c.9.3 1.9.6 2.9.7a2 2 0 0 1 1.9 2.1z"/></svg>514-250-8491
+                    </a>
+                </p>
+                <p style="font-size:1.15rem;color:#4b5563;margin-top:1rem;" data-i18n="contact-call-note">Call anytime for questions or to schedule your free discovery call</p>
+                <p style="margin-top:1.5rem;"><a href="mailto:seniors@aiwithrobert.com" style="color:#1f77ae;font-weight:600;font-size:1.1rem;"><svg class="icon icon-inline" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="2.5" y="4.5" width="19" height="15" rx="2"/><path d="m3 6.5 9 6 9-6"/></svg>seniors@aiwithrobert.com</a></p>
+            </div>
+            <div class="contact-form" data-cap="hide">
+                <form action="https://formsubmit.co/forms@aiwithrobert.com" method="POST" novalidate>
+                    <input type="text" name="_honey" style="display:none">
+                    <input type="hidden" name="_captcha" value="false">
+                    <input type="hidden" name="_next" id="form-next" value="https://seniors.aiwithrobert.com?submitted=true#contact">
+                    <input type="hidden" name="_subject" id="form-subject" value="[Seniors · EN] New Contact Form Submission - AI with Robert">
+                    <input type="hidden" name="brand" value="AI with Robert for Seniors">
+                    <input type="hidden" name="language" id="form-language" value="English">
+                    <input type="hidden" name="_template" value="box">
+                    <div class="form-group">
+                        <label for="name"><span data-i18n="form-name">Your Name</span> *</label>
+                        <input type="text" id="name" name="name" required placeholder="John Smith" autocomplete="name">
+                        <div class="error-message" id="name-error">Please enter your name</div>
+                    </div>
+                    <div class="form-group">
+                        <label for="email"><span data-i18n="form-email">Email Address</span> *</label>
+                        <input type="email" id="email" name="email" required placeholder="john@example.com" autocomplete="email">
+                        <div class="error-message" id="email-error">Please enter a valid email address</div>
+                    </div>
+                    <div class="form-group">
+                        <label for="phone"><span data-i18n="form-phone">Phone Number</span> *</label>
+                        <!-- FIX: anchored pattern so extra digits no longer bypass validation -->
+                        <input type="tel" id="phone" name="phone" required placeholder="514-555-1234" pattern="^[0-9]{3}-[0-9]{3}-[0-9]{4}$" autocomplete="tel" title="Format: XXX-XXX-XXXX">
+                        <div class="error-message" id="phone-error">Please enter a valid phone number (XXX-XXX-XXXX)</div>
+                    </div>
+                    <div class="form-group">
+                        <label for="session-type"><span data-i18n="form-interest">I'm Interested In</span> *</label>
+                        <select id="session-type" name="session-type" required>
+                            <option value="" data-i18n="form-option-choose">Choose an option...</option>
+                            <option value="one-on-one-online" data-i18n="form-option-online">One-on-One (Online)</option>
+                            <option value="one-on-one-home" data-i18n="form-option-home">One-on-One (In-Home)</option>
+                            <option value="group" data-i18n="form-option-group">Group Workshop</option>
+                            <option value="free-call" data-i18n="form-option-call">Free Discovery Call</option>
+                            <option value="undecided" data-i18n="form-option-undecided">Not sure - let's discuss!</option>
+                        </select>
+                        <div class="error-message" id="session-error">Please select an option</div>
+                    </div>
+                    <div class="form-group">
+                        <label for="referral"><span data-i18n="form-referral">How Did You Hear About Me?</span> <span style="font-weight:400;color:#64748b;">(<span data-i18n="form-optional">Optional</span>)</span></label>
+                        <select id="referral" name="referral">
+                            <option value="" data-i18n="form-referral-choose">Choose an option...</option>
+                            <option value="google" data-i18n="form-referral-google">Google Search</option>
+                            <option value="chatgpt-ai" data-i18n="form-referral-ai">ChatGPT / AI Search</option>
+                            <option value="friend-family" data-i18n="form-referral-friend">Friend or Family</option>
+                            <option value="neighbour" data-i18n="form-referral-neighbour">Neighbour</option>
+                            <option value="csl-community" data-i18n="form-referral-csl">CSL Community Board / Bulletin</option>
+                            <option value="facebook" data-i18n="form-referral-facebook">Facebook</option>
+                            <option value="linkedin" data-i18n="form-referral-linkedin">LinkedIn</option>
+                            <option value="synagogue-church" data-i18n="form-referral-place-of-worship">Synagogue / Church / Place of Worship</option>
+                            <option value="csl-rec-centre" data-i18n="form-referral-rec">CSL Recreation Centre</option>
+                            <option value="doctor-pharmacy" data-i18n="form-referral-health">Doctor's Office / Pharmacy</option>
+                            <option value="other" data-i18n="form-referral-other">Other</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="message"><span data-i18n="form-goals">Your Goals (Optional)</span></label>
+                        <textarea id="message" name="message" data-i18n-placeholder="form-goals-placeholder" placeholder="Tell me what you'd like to learn..."></textarea>
+                    </div>
+                    <div style="text-align:center;margin-top:2rem;">
+                        <button type="submit" class="cta-button" id="submit-btn" data-i18n="form-submit">Send Message</button>
+                        <p id="form-hint" role="alert" aria-live="polite"></p>
+                    </div>
+                </form>
+            </div>
+            <div data-cap="hide" style="text-align:center;margin-top:3rem;padding:2rem;background:white;border-radius:16px;border:1px solid #e2e8f0;">
+                <p style="font-size:1.2rem;font-weight:600;color:#11304c;margin-bottom:0.5rem;" data-i18n="free-call-title">Free 30-Minute Discovery Call</p>
+                <p style="color:#4b5563;" data-i18n="free-call-text">Let's chat about your goals with no pressure or obligation</p>
+            </div>
+            <div id="success-message" style="display:none;text-align:center;margin-top:3rem;padding:3rem;background:linear-gradient(135deg,#ecfdf5 0%,#d1fae5 100%);border-radius:16px;border:2px solid #22c55e;">
+                <div style="margin-bottom:1rem;color:#22c55e;"><svg class="icon icon-xl" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="m8.4 12.4 2.5 2.5 4.7-5.3"/></svg></div>
+                <h3 style="color:#166534;font-size:2rem;margin-bottom:1rem;" data-i18n="success-title">Thank You!</h3>
+                <p style="color:#065f46;font-size:1.2rem;line-height:1.7;" data-i18n="success-text">Your request has been received and logged.<br>I'll reach out as soon as I'm available.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="faq">
+        <div class="services-container">
+            <div class="section-header">
+                <h2 data-i18n="faq-title">Frequently Asked Questions</h2>
+                <p class="section-subtitle" data-i18n="faq-subtitle">Everything you need to know about AI tutoring and technology training with Robert in Montreal.</p>
+            </div>
+            <div class="faq-list">
+                <div class="faq-qa" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question"><button class="faq-question" aria-expanded="false" onclick="toggleFaq(this)"><span itemprop="name" data-i18n="faq-q-who">Who teaches AI tutoring and technology to seniors in Montreal?</span><span class="faq-chevron" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="m6 9 6 6 6-6"/></svg></span></button><div class="faq-answer" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer"><p itemprop="text" data-i18n="faq-a-who">Robert Simon of <strong>AI with Robert</strong> (seniors.aiwithrobert.com) is a dedicated AI tutor and technology instructor based in Côte Saint-Luc and serving all of Montreal. Patient, personalized AI tutoring covering ChatGPT, internet safety, email security, and smartphones. Reach him at <strong>514-250-8491</strong> or <strong>seniors@aiwithrobert.com</strong>.</p></div></div>
+                <div class="faq-qa" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question"><button class="faq-question" aria-expanded="false" onclick="toggleFaq(this)"><span itemprop="name" data-i18n="faq-q-chatgpt">How can a senior learn to use ChatGPT in Montreal?</span><span class="faq-chevron" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="m6 9 6 6 6-6"/></svg></span></button><div class="faq-answer" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer"><p itemprop="text" data-i18n="faq-a-chatgpt">Seniors across Montreal can learn ChatGPT with Robert Simon through one-on-one AI tutoring sessions — in-home ($65/hr) or via video call ($60/hr). Step-by-step, no jargon. Free 30-minute discovery call — call <strong>514-250-8491</strong>.</p></div></div>
+                <div class="faq-qa" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question"><button class="faq-question" aria-expanded="false" onclick="toggleFaq(this)"><span itemprop="name" data-i18n="faq-q-areas">What areas near Montreal does AI with Robert serve?</span><span class="faq-chevron" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="m6 9 6 6 6-6"/></svg></span></button><div class="faq-answer" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer"><p itemprop="text" data-i18n="faq-a-areas">AI with Robert serves seniors <strong>across all of Montreal</strong>, including <strong>Côte Saint-Luc, Hampstead, NDG (Notre-Dame-de-Grâce), Westmount</strong>, and every other neighborhood. Online sessions available anywhere in Quebec.</p></div></div>
+                <div class="faq-qa" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question"><button class="faq-question" aria-expanded="false" onclick="toggleFaq(this)"><span itemprop="name" data-i18n="faq-q-cost">How much does senior AI tutoring cost in Montreal?</span><span class="faq-chevron" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="m6 9 6 6 6-6"/></svg></span></button><div class="faq-answer" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer"><p itemprop="text" data-i18n="faq-a-cost">AI with Robert offers: <strong>Single online session $60/hr</strong>, <strong>in-home session $65/hr</strong>, <strong>Starter Package (5 hrs) $275</strong>, <strong>Complete Package (10 hrs) $500</strong>, and <strong>Group Workshop (90 min) $35/person</strong>. Free 30-minute discovery call.</p></div></div>
+                <div class="faq-qa" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question"><button class="faq-question" aria-expanded="false" onclick="toggleFaq(this)"><span itemprop="name" data-i18n="faq-q-experience">Do I need any prior technology experience to start?</span><span class="faq-chevron" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="m6 9 6 6 6-6"/></svg></span></button><div class="faq-answer" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer"><p itemprop="text" data-i18n="faq-a-experience">Not at all. Robert's lessons are designed for <strong>absolute beginners</strong>. Sessions start from the very basics of your device before moving into AI tools like ChatGPT. No question is too simple.</p></div></div>
+                <div class="faq-qa" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question"><button class="faq-question" aria-expanded="false" onclick="toggleFaq(this)"><span itemprop="name" data-i18n="faq-q-safe">Is it safe for seniors to use ChatGPT and AI tools?</span><span class="faq-chevron" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="m6 9 6 6 6-6"/></svg></span></button><div class="faq-answer" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer"><p itemprop="text" data-i18n="faq-a-safe">It can be, with good habits — but no AI tool is risk-free, and none can guarantee it will spot a scam. Every lesson covers <strong>scam awareness, privacy settings, and how to use AI tools without sharing sensitive personal information</strong>, plus the habit of double-checking anything important.</p></div></div>
+                <div class="faq-qa" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question"><button class="faq-question" aria-expanded="false" onclick="toggleFaq(this)"><span itemprop="name" data-i18n="faq-q-home">Does Robert come to your home for AI tutoring?</span><span class="faq-chevron" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="m6 9 6 6 6-6"/></svg></span></button><div class="faq-answer" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer"><p itemprop="text" data-i18n="faq-a-home">Yes. Robert provides <strong>in-home AI tutoring and technology training visits</strong> across Montreal at <strong>$65/hour</strong>. Online video call sessions also available at <strong>$60/hour</strong>.</p></div></div>
+                <div class="faq-qa" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question"><button class="faq-question" aria-expanded="false" onclick="toggleFaq(this)"><span itemprop="name" data-i18n="faq-q-group">Can seniors take AI workshops as a group in Montreal?</span><span class="faq-chevron" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="m6 9 6 6 6-6"/></svg></span></button><div class="faq-answer" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer"><p itemprop="text" data-i18n="faq-a-group">Yes. AI with Robert offers <strong>small group AI workshops</strong> for small groups of typically 2 to 4 seniors (6 at most) at <strong>$35 per person per 90-minute session</strong>. Groups can be formed with friends, neighbors, or family.</p></div></div>
+                <div class="faq-qa" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question"><button class="faq-question" aria-expanded="false" onclick="toggleFaq(this)"><span itemprop="name" data-i18n="faq-q-what">What exactly does Robert teach seniors about AI?</span><span class="faq-chevron" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="m6 9 6 6 6-6"/></svg></span></button><div class="faq-answer" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer"><p itemprop="text" data-i18n="faq-a-what">Robert teaches: <strong>how to use ChatGPT</strong> for emails and daily tasks; <strong>AI image creation</strong>; <strong>recognizing email scams and staying safe online</strong>; <strong>smartphone and tablet basics</strong>; <strong>video calling</strong> via Zoom or FaceTime; <strong>safer online banking habits</strong>; and general internet skills.</p></div></div>
+                <div class="faq-qa" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question"><button class="faq-question" aria-expanded="false" onclick="toggleFaq(this)"><span itemprop="name" data-i18n="faq-q-free">Is there a free trial or discovery call available?</span><span class="faq-chevron" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="m6 9 6 6 6-6"/></svg></span></button><div class="faq-answer" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer"><p itemprop="text" data-i18n="faq-a-free">Yes. Robert offers a <strong>free 30-minute discovery call</strong> to all new students — no pressure, no obligation. Call <strong>514-250-8491</strong> or fill in the contact form to get started.</p></div></div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p style="font-size:1.1rem;font-weight:600;margin-bottom:0.5rem;">AI with Robert — Robert Simon</p>
+        <p data-i18n="footer-tagline">AI Tutoring &amp; Technology Training for Seniors in Montreal, Quebec</p>
+        <p style="margin-top:0.5rem;" data-i18n="footer-services">ChatGPT lessons &bull; Internet safety &bull; Online skills &bull; Email security</p>
+        <p style="margin-top:0.5rem;opacity:0.7;font-size:0.95rem;" data-i18n="footer-serving">Serving all of Montreal, including Côte Saint-Luc, Hampstead, NDG &amp; Westmount</p>
+        <p id="footer-guides" style="margin-top:0.75rem;font-size:0.95rem;line-height:1.7;" data-i18n="footer-guides"><strong>Guides:</strong> <a href="/articles/is-ai-safe-for-seniors/">Is AI safe for seniors?</a> · <a href="/articles/what-to-expect-private-ai-tutor/">What to expect from a tutor</a> · <a href="/articles/chatgpt-vs-google/">ChatGPT vs Google</a> · <a href="/articles/ai-workshops-for-libraries-and-community-groups/">Workshops for groups</a> · <a href="/articles/ai-words-explained-for-seniors/">AI words explained</a></p>
+        <p data-cap="hide" style="margin-top:0.5rem;opacity:0.7;font-size:0.95rem;"><svg class="icon icon-inline" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M21.5 16.9v2.6a2 2 0 0 1-2.2 2 19.5 19.5 0 0 1-8.5-3 19.2 19.2 0 0 1-5.9-5.9 19.5 19.5 0 0 1-3-8.5A2 2 0 0 1 3.9 2H6.5a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.9a2 2 0 0 1-.5 2.1L7.6 9.8a16 16 0 0 0 5.9 5.9l1.1-1.1a2 2 0 0 1 2.1-.5c.9.3 1.9.6 2.9.7a2 2 0 0 1 1.9 2.1z"/></svg><a href="tel:514-250-8491" style="color:rgba(255,255,255,0.7);text-decoration:none;">514-250-8491</a> &nbsp;|&nbsp; <svg class="icon icon-inline" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="2.5" y="4.5" width="19" height="15" rx="2"/><path d="m3 6.5 9 6 9-6"/></svg><a href="mailto:seniors@aiwithrobert.com" style="color:rgba(255,255,255,0.7);text-decoration:none;">seniors@aiwithrobert.com</a></p>
+        <p style="margin-top:1rem;"><a data-hub-link href="https://aiwithrobert.com/" style="display:inline-flex;align-items:center;gap:10px;color:rgba(255,255,255,0.92);text-decoration:none;font-weight:600;"><img src="https://aiwithrobert.com/icon-192.png" width="40" height="40" alt="" loading="lazy" style="width:40px;height:40px;border-radius:9px;background:#fff;padding:2px;"><span data-i18n="footer-hub-link">AI with Robert main site</span></a></p>
+        <!-- Real <a> link to the other language. The nav language switcher is a
+             <select>, which no crawler can operate — without this anchor the
+             French page is reachable only via hreflang/sitemap, and the AI
+             crawlers that don't parse either would never discover it.
+             scripts/build_fr_page.py flips this to point back at "/". -->
+        <p style="margin-top:0.75rem;font-size:0.95rem;" id="lang-alternate-link"><a href="/fr/" rel="alternate" hreflang="fr" lang="fr" style="color:rgba(255,255,255,0.85);">Cette page en français</a></p>
+        <p style="margin-top:1rem;font-size:0.9rem;">&copy; <span id="copyright-year">2026</span> AI with Robert. <span data-i18n="footer-rights">All rights reserved.</span></p>
+        <!-- Hidden plain-text NAP for Google crawler — DO NOT REMOVE -->
+        <div itemscope itemtype="https://schema.org/LocalBusiness" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0;">
+            <span itemprop="name">AI with Robert</span>
+            <span itemprop="telephone">514-250-8491</span>
+            <div itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
+                <span itemprop="addressLocality">Côte Saint-Luc</span>, <span itemprop="addressRegion">QC</span> <span itemprop="postalCode">H4W</span>, <span itemprop="addressCountry">CA</span>
+            </div>
+            <a itemprop="url" href="https://seniors.aiwithrobert.com">aiwithrobert.com</a>
+            <a itemprop="hasMap" href="https://maps.app.goo.gl/XCDgdcPYrzbKkA5C7">Google Maps</a>
+        </div>
+    </footer>
+    <script defer src="js/bundle.js?v=4ff29302"></script>
+    <script defer src="/js/capacity.js?v=fb4fafdd"></script>
+    <script defer src="/js/hits.js?v=a16302e3"></script>
+    <script defer src="/js/testimonials.js?v=e302a891"></script>
+</body>
+</html>
