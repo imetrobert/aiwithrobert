@@ -16,3 +16,6 @@ seniors.aiwithrobert.com (repo imetrobert/aiwithrobert): bilingual EN/FR static 
 - Video: intro video on YouTube (channel AI with Robert for Seniors); #video section English only (dropped from /fr/ by build_fr_page.py).
 - SEO/AIO: disambiguation from the unrelated aiwithrobert.live, llms.txt definition, WebSite schema. Freshness dates are automatic (stamp_dates.py).
 - Hardening for free Claude: scripts/stamp_assets.py, scripts/check_site.py, build-assets.yml runs the builders and checks; CLAUDE.md slimmed (long notes in docs/reference.md).
+
+## 2026-12-02: change-file robot
+- Fixes from free Claude now arrive as change files pasted into changes/ (guide: docs/CHANGE-FILES.md in aiwithrobert-root). .github/workflows/apply-changes.yml calls the shared robot, which runs this repo's checks and restarts its build/deploy workflows. Robert never hand-edits code on the iPhone.
