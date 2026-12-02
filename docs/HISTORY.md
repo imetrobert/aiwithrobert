@@ -19,3 +19,4 @@ seniors.aiwithrobert.com (repo imetrobert/aiwithrobert): bilingual EN/FR static 
 
 ## 2026-12-02: change-file robot
 - Fixes from free Claude now arrive as change files pasted into changes/ (guide: docs/CHANGE-FILES.md in aiwithrobert-root). .github/workflows/apply-changes.yml calls the shared robot, which runs this repo's checks and restarts its build/deploy workflows. Robert never hand-edits code on the iPhone.
+- 2026-12-02: change-file robot live test in this repo (line added by the robot).
