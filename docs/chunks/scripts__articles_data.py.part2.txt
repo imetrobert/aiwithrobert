@@ -1,0 +1,116 @@
+[scripts/articles_data.py lines 258-372; generated piece, edit scripts/articles_data.py itself]
+
+ {
+  "id": "glossary",
+  "en": dict(
+    slug="ai-words-explained-for-seniors",
+    title="AI Words Explained for Seniors: A Plain-Language Glossary",
+    desc="What is a prompt? A hallucination? Phishing? A plain-language glossary of 28 AI and online safety words for seniors, with everyday examples.",
+    h1="AI words explained in plain language",
+    intro="New words can make AI feel harder than it is. Here are 28 of the ones you are most likely to meet, explained simply, with an everyday example where it helps.",
+    body="""
+<h2>The basics</h2>
+<ul>
+<li><strong>AI (artificial intelligence).</strong> Computer programs that can do things that usually need a person's judgment, such as writing, answering questions or recognizing speech. It is a tool that follows patterns, not a person.</li>
+<li><strong>Chatbot.</strong> A program you type or talk to, and it answers in everyday language. ChatGPT, Gemini and Copilot are chatbots.</li>
+<li><strong>ChatGPT.</strong> A popular chatbot. You type a question and it replies in a conversation. It has a free version and paid versions.</li>
+<li><strong>Prompt.</strong> What you type or say to the chatbot: your question or request. For example: &ldquo;Explain this bill in simple words.&rdquo;</li>
+<li><strong>Generative AI.</strong> AI that creates something new when you ask, such as a letter, a summary or a picture, instead of only looking things up.</li>
+<li><strong>Response.</strong> The chatbot's answer to your prompt. You can reply to it, ask it to shorten it or ask it to try again.</li>
+<li><strong>Conversation (or chat).</strong> The back-and-forth with a chatbot. Most keep the earlier messages in view, so you can say &ldquo;make that shorter&rdquo; without repeating everything.</li>
+</ul>
+<h2>Why it can be wrong</h2>
+<ul>
+<li><strong>Hallucination.</strong> When a chatbot gives an answer that sounds sure but is wrong or made up, such as an opening hour or a name that does not exist. It is the main reason to double-check anything important.</li>
+<li><strong>Training data.</strong> The large amount of writing a chatbot learned from before you ever used it. It explains why it can write well and why it can be out of date.</li>
+<li><strong>Web search (in a chatbot).</strong> Some chatbots can look things up on the internet before they answer, and can show where the information came from. Open the source when it matters.</li>
+<li><strong>Bias.</strong> When an answer leans one way because of the material the AI learned from. A reason to ask for more than one point of view.</li>
+<li><strong>Summarize.</strong> Ask the chatbot to shorten a long text into the key points. Handy for a long letter, then read the original for anything that matters.</li>
+</ul>
+<h2>Staying safe</h2>
+<ul>
+<li><strong>Personal information.</strong> Details that identify you or give access to your money: passwords, bank and card numbers, your social insurance number. Do not type them into a chat.</li>
+<li><strong>Privacy settings.</strong> Choices in an app about what it keeps and shares, including whether your chats may be used to improve the service. Worth a look the first time you use a tool.</li>
+<li><strong>Scam.</strong> A trick to get your money or information. Scammers may now use AI to write convincing messages, so a polished message proves nothing.</li>
+<li><strong>Phishing.</strong> A message pretending to be your bank, a delivery company or the government to make you click a link or share a code. Contact the organization yourself, using a number you already trust.</li>
+<li><strong>Deepfake.</strong> A fake voice, photo or video made with AI that can sound or look real. If a call or video asks for money urgently, hang up and phone the person on their usual number.</li>
+<li><strong>Two-step verification.</strong> A second check when you sign in, such as a code sent to your phone. It protects your account even if someone learns your password.</li>
+<li><strong>Password manager.</strong> An app that stores your passwords safely so each account can have its own. You remember one strong password instead of many.</li>
+</ul>
+<h2>Everyday words around AI</h2>
+<ul>
+<li><strong>Voice assistant.</strong> A feature you speak to, such as Siri or Google Assistant, to set a timer, call someone or ask a quick question.</li>
+<li><strong>Account.</strong> Your sign-in for a service, usually with an email address and a password. Some chatbots work without one, with fewer features.</li>
+<li><strong>Free plan and paid plan.</strong> Most chatbots offer a free version with limits and a paid one with more features. You can learn a lot on the free plan first.</li>
+<li><strong>App.</strong> A program on your phone or tablet. Chatbots come as apps and as websites.</li>
+<li><strong>Cloud.</strong> Storage and computing on the internet instead of on your own device. When a chatbot answers, the work happens in the cloud.</li>
+<li><strong>Update.</strong> A new version of an app or phone software that adds features and fixes security problems. Installing updates is one of the simplest safety habits.</li>
+<li><strong>Screenshot.</strong> A picture of your phone screen. Handy to show a helper exactly what you see, but hide personal details first.</li>
+<li><strong>Translate.</strong> Ask a chatbot to put text into another language, such as English to French. Good for understanding, but have a person check anything official.</li>
+<li><strong>Dictation.</strong> Speaking instead of typing. Most phones can turn your voice into text, which also works for asking a chatbot a question.</li>
+</ul>
+<h2>Learning the words with someone beside you</h2>
+<p>Many people find these words click faster when they try them on their own device with a patient person next to them. That is what AI with Robert for Seniors offers, at home or online, in English and French.</p>
+""",
+    cta="Want to try these words in practice? Book a free 30-minute discovery call.",
+    related=["safe", "expect"],
+    faq=[("What is a prompt in AI?", "A prompt is what you type or say to a chatbot: your question or request, such as asking it to explain a bill in simple words."),
+         ("What is an AI hallucination?", "It is when a chatbot gives an answer that sounds sure but is wrong or made up. That is why anything important should be checked in a second place.")],
+  ),
+  "fr": dict(
+    slug="les-mots-de-lia-expliques-simplement",
+    title="Les mots de l’IA expliqués aux aînés : un glossaire en langage simple",
+    desc="Qu’est-ce qu’une requête? Une hallucination? L’hameçonnage? Un glossaire en langage simple de 28 mots de l’IA et de la sécurité en ligne, pour aînés.",
+    h1="Les mots de l’IA expliqués simplement",
+    intro="Les nouveaux mots peuvent rendre l’IA plus compliquée qu’elle ne l’est. Voici 28 des mots que vous rencontrerez le plus souvent, expliqués simplement, avec un exemple du quotidien au besoin.",
+    body="""
+<h2>Les bases</h2>
+<ul>
+<li><strong>IA (intelligence artificielle).</strong> Des programmes informatiques capables de faire des choses qui demandent habituellement du jugement humain, comme rédiger, répondre à des questions ou reconnaître la parole. C’est un outil qui suit des modèles, pas une personne.</li>
+<li><strong>Agent conversationnel (« chatbot »).</strong> Un programme à qui vous écrivez ou parlez et qui répond dans un langage courant. ChatGPT, Gemini et Copilot en sont des exemples.</li>
+<li><strong>ChatGPT.</strong> Un agent conversationnel très connu. Vous posez une question et il répond sous forme de conversation. Il existe une version gratuite et des versions payantes.</li>
+<li><strong>Requête (« prompt »).</strong> Ce que vous écrivez ou dites à l’agent conversationnel : votre question ou votre demande. Par exemple : « Explique-moi cette facture en mots simples. »</li>
+<li><strong>IA générative.</strong> Une IA qui crée quelque chose de nouveau sur demande, comme une lettre, un résumé ou une image, au lieu de seulement chercher de l’information.</li>
+<li><strong>Réponse.</strong> Ce que l’agent conversationnel vous répond. Vous pouvez y répondre, lui demander de raccourcir ou de réessayer.</li>
+<li><strong>Conversation.</strong> L’échange avec l’agent conversationnel. La plupart gardent les messages précédents en mémoire, donc vous pouvez dire « raccourcis ça » sans tout répéter.</li>
+</ul>
+<h2>Pourquoi elle peut se tromper</h2>
+<ul>
+<li><strong>Hallucination.</strong> Quand l’agent donne une réponse qui semble sûre mais qui est fausse ou inventée, comme une heure d’ouverture ou un nom qui n’existe pas. C’est la principale raison de vérifier tout ce qui est important.</li>
+<li><strong>Données d’entraînement.</strong> La grande quantité de textes dont l’agent a appris avant que vous l’utilisiez. Cela explique pourquoi il écrit bien et pourquoi il peut être dépassé.</li>
+<li><strong>Recherche sur le Web (dans un agent conversationnel).</strong> Certains agents peuvent chercher sur Internet avant de répondre et indiquer d’où vient l’information. Ouvrez la source quand c’est important.</li>
+<li><strong>Biais.</strong> Quand une réponse penche d’un côté à cause des textes dont l’IA a appris. Une bonne raison de demander plus d’un point de vue.</li>
+<li><strong>Résumer.</strong> Demander à l’agent de réduire un long texte à l’essentiel. Utile pour une longue lettre, mais lisez l’original pour ce qui compte.</li>
+</ul>
+<h2>Rester en sécurité</h2>
+<ul>
+<li><strong>Renseignements personnels.</strong> Les détails qui vous identifient ou donnent accès à votre argent : mots de passe, numéros bancaires et de carte, numéro d’assurance sociale. Ne les tapez pas dans une conversation.</li>
+<li><strong>Paramètres de confidentialité.</strong> Les choix d’une application sur ce qu’elle conserve et partage, y compris si vos conversations peuvent servir à améliorer le service. Ils valent un coup d’œil dès la première utilisation.</li>
+<li><strong>Arnaque.</strong> Une ruse pour obtenir votre argent ou vos renseignements. Les fraudeurs peuvent maintenant se servir de l’IA pour écrire des messages convaincants : un message bien rédigé ne prouve rien.</li>
+<li><strong>Hameçonnage.</strong> Un message qui se fait passer pour votre banque, une entreprise de livraison ou le gouvernement afin de vous faire cliquer sur un lien ou donner un code. Communiquez vous-même avec l’organisme, à un numéro que vous connaissez déjà.</li>
+<li><strong>Hypertrucage (« deepfake »).</strong> Une fausse voix, photo ou vidéo créée avec l’IA qui peut sembler vraie. Si un appel ou une vidéo réclame de l’argent d’urgence, raccrochez et rappelez la personne à son numéro habituel.</li>
+<li><strong>Vérification en deux étapes.</strong> Une deuxième vérification à la connexion, comme un code envoyé à votre téléphone. Elle protège votre compte même si quelqu’un découvre votre mot de passe.</li>
+<li><strong>Gestionnaire de mots de passe.</strong> Une application qui range vos mots de passe en lieu sûr pour que chaque compte ait le sien. Vous retenez un seul mot de passe solide au lieu de plusieurs.</li>
+</ul>
+<h2>Les mots du quotidien autour de l’IA</h2>
+<ul>
+<li><strong>Assistant vocal.</strong> Une fonction à qui vous parlez, comme Siri ou l’Assistant Google, pour régler une minuterie, appeler quelqu’un ou poser une question rapide.</li>
+<li><strong>Compte.</strong> Votre identifiant pour un service, habituellement une adresse courriel et un mot de passe. Certains agents fonctionnent sans compte, avec moins de fonctions.</li>
+<li><strong>Version gratuite et forfait payant.</strong> La plupart des agents offrent une version gratuite avec des limites et une version payante avec plus de fonctions. On peut beaucoup apprendre avec la version gratuite d’abord.</li>
+<li><strong>Application.</strong> Un programme sur votre téléphone ou votre tablette. Les agents conversationnels existent en applications et en sites Web.</li>
+<li><strong>Nuage (infonuagique).</strong> Le stockage et le calcul faits sur Internet plutôt que sur votre appareil. Quand un agent répond, le travail se fait dans le nuage.</li>
+<li><strong>Mise à jour.</strong> Une nouvelle version d’une application ou du logiciel de votre téléphone, qui ajoute des fonctions et corrige des failles de sécurité. Installer les mises à jour est l’une des habitudes de sécurité les plus simples.</li>
+<li><strong>Capture d’écran.</strong> Une image de l’écran de votre téléphone. Pratique pour montrer à un aidant exactement ce que vous voyez, mais cachez d’abord les renseignements personnels.</li>
+<li><strong>Traduire.</strong> Demander à l’agent de mettre un texte dans une autre langue, par exemple de l’anglais au français. Utile pour comprendre, mais faites vérifier par une personne tout ce qui est officiel.</li>
+<li><strong>Dictée.</strong> Parler au lieu de taper. La plupart des téléphones transforment votre voix en texte, ce qui sert aussi à poser une question à un agent conversationnel.</li>
+</ul>
+<h2>Apprivoiser les mots avec quelqu’un à vos côtés</h2>
+<p>Beaucoup de gens trouvent que ces mots deviennent clairs plus vite quand ils les essaient sur leur propre appareil, avec une personne patiente à côté. C’est ce que propose AI with Robert pour aînés, à domicile ou en ligne, en français et en anglais.</p>
+""",
+    cta="Envie d’essayer ces mots en pratique? Réservez un appel de découverte gratuit de 30 minutes.",
+    related=["safe", "expect"],
+    faq=[("Qu’est-ce qu’une requête (prompt) en IA?", "C’est ce que vous écrivez ou dites à un agent conversationnel : votre question ou votre demande, par exemple lui demander d’expliquer une facture en mots simples."),
+         ("Qu’est-ce qu’une hallucination de l’IA?", "C’est quand un agent conversationnel donne une réponse qui semble sûre mais qui est fausse ou inventée. C’est pourquoi tout ce qui est important doit être vérifié ailleurs.")],
+  ),
+ },
+]
