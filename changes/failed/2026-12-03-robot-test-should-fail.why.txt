@@ -1,4 +1,0 @@
-NOT APPLIED (2026-12-03): In index.html, the FIND text beginning "this text is not in the file (robot test)" was not found. The file may have changed since the fix was written; ask free Claude to re-read the file and write the change again.
-
-Nothing in the repo was changed by this file.
-What to do: paste this note and the change file into free Claude and ask for a corrected change file.
