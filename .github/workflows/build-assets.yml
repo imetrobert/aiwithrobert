@@ -33,28 +33,8 @@ jobs:
       # ── Bundle JS ──────────────────────────────────────────────────────────
       # Order matters: translations must load before language.js uses them,
       # and main.js must be last (it calls functions from all other modules).
-      - name: Concatenate JS source files → js/bundle.js
-        run: |
-          cat \
-            js/i18n.js \
-            js/language.js \
-            js/form.js \
-            js/ui.js \
-            js/main.js \
-            > js/bundle.js
-
-      # ── Bundle CSS ─────────────────────────────────────────────────────────
-      # Order: base first (reset/variables), then components, responsive last.
-      - name: Concatenate CSS source files → css/styles.css
-        run: |
-          cat \
-            css/base.css \
-            css/nav.css \
-            css/hero.css \
-            css/sections.css \
-            css/footer.css \
-            css/responsive.css \
-            > css/styles.css
+      - name: Build js/bundle.js and css/styles.css (lists in scripts/build_bundles.sh)
+        run: bash scripts/build_bundles.sh
 
       # ── Verify English/French text agree before building anything ─────────
       # Runs first so a missing or mismatched translation fails the build

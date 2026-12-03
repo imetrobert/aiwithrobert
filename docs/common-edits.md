@@ -9,12 +9,41 @@ Rule for any visible text with `data-i18n="key"`: change the SAME English text i
 and write the French in `js/i18n.js` (fr). Find a key fast: `grep -n "key-name" index.html js/i18n.js`.
 
 ## Change a price ($60 online, $65 in-home, $275 Starter, $500 Complete, $35 group)
-Pricing cards are `pricing-*` (rates `pricing-starter-rate`, `pricing-complete-rate`, savings in `pricing-*-details`). Edit in `index.html` + `js/i18n.js`
-(en + fr), then ALSO every other place the number appears: grep the OLD number itself (`grep -rn '\$275' index.html js/i18n.js js/language.js llms.txt scripts/articles_data.py`, or `\$60` for hourly rates). Derived text must be recomputed by hand: "Save $25" (Starter), "Save $100" (Complete), per-hour figures like "$55/hr". Group workshop is $35 per person, a different price from the $275 Starter: confirm which one is meant. The invoicing app keeps its own copy of the Seniors rates in `src/lib/services.js` (repo Ai-with-Robert-Invoicing-System; starter-package 275, complete-package 500, with the "save" text in the description): change it too. Never open `index.html` or `js/i18n.js` whole; use grep. Places:
-meta description and og/twitter tags, the 6 JSON-LD blocks (LocalBusiness, Person, FAQPage, WebPage, WebSite, Review: `"price"`, `"priceRange"`),
-`#entity-aside`, `#geo-summary`, `#about` summary, FAQ answers, hidden NAP block before `</footer>`, `js/language.js` title/description
-strings (must match `<head>`), `llms.txt` Pricing block, and guide pages (`scripts/articles_data.py`). `check_site.py` fails if a price in
-`llms.txt` is missing from the home page. If you reword a JSON-LD string also update `FR_SUBS` in `scripts/build_fr_page.py`.
+**Free Claude: you do not need to open the code for this.** Each Seniors price appears in exactly three forms, in
+`index.html`, `js/i18n.js` and `llms.txt` (checked 2026-12-03): `$N` (English), `N$` (French) and `"price": "N"`
+(search-engine data). Change file for imetrobert/aiwithrobert, one block per form (example: in-home $65 to $70):
+```
+@@@ REPLACE ALL IN: index.html, js/i18n.js, llms.txt
+@@@ FIND
+$65
+@@@ REPLACE
+$70
+@@@ END
+@@@ REPLACE ALL IN: js/i18n.js
+@@@ FIND
+65$
+@@@ REPLACE
+70$
+@@@ END
+@@@ REPLACE ALL IN: index.html
+@@@ FIND
+"price": "65"
+@@@ REPLACE
+"price": "70"
+@@@ END
+@@@ APPEND: docs/HISTORY.md
+- YYYY-MM-DD: in-home session price changed from $65 to $70.
+@@@ END
+```
+Then, only when it applies:
+- **$35 group vs $275 Starter:** different offers; confirm which one Robert means.
+- **Lowest or highest price changes** ($35 or $500): also `"priceRange": "$35 - $500 CAD"` in `index.html` (a FIND/REPLACE).
+- **Package prices** ($275, $500): the saving text is derived ("Save $25" Starter, "Save $100" Complete, and per-hour
+  figures like "$55/hr"); recompute it and change it the same way (REPLACE ALL on `Save $25` etc.).
+- **The invoicing app** keeps its own copy: second change file for imetrobert/ai-with-robert-invoicing-system,
+  `src/lib/services.js`, the line `rate: 65.00,` (FIND it with the `id:` line above it; read the file, it is small).
+- If the robot says a form was "found nowhere", drop that block and resend.
+The site rebuilds the French page by itself; `check_site.py` (run by the robot) fails if `llms.txt` and the page disagree.
 
 ## Change the phone, email or hours
 Phone 514-250-8491 and `seniors@aiwithrobert.com` repeat in the same places as prices plus the nav link and contact section

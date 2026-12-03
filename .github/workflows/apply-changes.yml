@@ -17,5 +17,5 @@ jobs:
     uses: imetrobert/aiwithrobert-root/.github/workflows/apply-changes-reusable.yml@main
     with:
       setup: ""
-      check: "python3 scripts/check_site.py && python3 scripts/check_content_sync.py"
+      check: "bash scripts/build_bundles.sh && python3 scripts/stamp_assets.py && python3 scripts/check_content_sync.py && python3 scripts/build_fr_page.py && python3 scripts/build_articles.py && python3 scripts/check_site.py"
       dispatch: "build-assets.yml indexnow.yml chunks.yml"
