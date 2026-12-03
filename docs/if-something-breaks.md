@@ -1,5 +1,6 @@
 # If something breaks (read this first, then fix only what it names)
 
+0. **An email from GitHub says "Run failed":** open https://raw.githubusercontent.com/imetrobert/aiwithrobert-root/main/docs/WORKFLOW-ERRORS.md and follow only the row for this repo and workflow (it covers every workflow in every repo). Ask Robert for the last ~20 lines of the red step if he pasted only the email.
 1. **A red run or an email from GitHub:** Actions tab, open the failed run, read the last 20 lines of the red step.
    - "Build Assets" red: run `python3 scripts/check_site.py` and `python3 scripts/check_content_sync.py` locally; each prints the exact problem. Usual causes: an English text changed in `index.html` but not in `js/i18n.js` (or the reverse), a missing French string, or a JSON-LD string reworded without its entry in `scripts/build_fr_page.py` (`FR_SUBS`).
    - A generated file looks wrong (`fr/index.html`, `js/bundle.js`, `css/styles.css`, guide or service pages): never edit it by hand; fix the source and push, CI rebuilds it.
