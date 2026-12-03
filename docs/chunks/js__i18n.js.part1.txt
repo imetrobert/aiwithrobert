@@ -1,4 +1,4 @@
-[js/i18n.js lines 1-357; generated piece, edit js/i18n.js itself]
+[js/i18n.js lines 1-357; generated piece: copy FIND text from here; the change file names js/i18n.js]
 /**
  * i18n.js — All site translations
  * ─────────────────────────────────────────────────────────────────────────────

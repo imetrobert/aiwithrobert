@@ -1,4 +1,4 @@
-[scripts/articles_data.py lines 1-257; generated piece, edit scripts/articles_data.py itself]
+[scripts/articles_data.py lines 1-257; generated piece: copy FIND text from here; the change file names scripts/articles_data.py]
 # -*- coding: utf-8 -*-
 """Content for the seniors guides. Edit wording HERE, then run
 `python3 scripts/build_articles.py`. Bodies are small HTML fragments.
