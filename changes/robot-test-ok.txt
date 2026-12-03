@@ -1,0 +1,3 @@
+@@@ APPEND: docs/HISTORY.md
+- 2026-12-03: change-file robot test after the build-check update (no site change).
+@@@ END

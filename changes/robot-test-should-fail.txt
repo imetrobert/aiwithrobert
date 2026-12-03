@@ -1,0 +1,6 @@
+@@@ FILE: index.html
+@@@ FIND
+this text is not in the file (robot test)
+@@@ REPLACE
+x
+@@@ END
