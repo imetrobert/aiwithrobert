@@ -1,0 +1,3 @@
+@@@ APPEND: docs/HISTORY.md
+- 2026-12-04: change-file robot run to replace the deliberate failed test run of 2026-12-03 (no site change).
+@@@ END
