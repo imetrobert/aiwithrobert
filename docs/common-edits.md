@@ -101,3 +101,13 @@ Each testimonial says which language it was written in (`lang`) and may carry an
 
 ## Place names: Montreal leads, Côte Saint-Luc is the home base
 Since 2026-11-23 headlines, titles, meta tags, hero, subtitles, FAQ questions and the footer say Montreal (Montréal in French) so the service reads as island-wide. Côte Saint-Luc stays only where it is a fact: `addressLocality` in the JSON-LD (the Google Business Profile address), the "based in Côte Saint-Luc" lines, the `areaServed` list (Montreal first, then Côte Saint-Luc, Hampstead, NDG, Westmount), the testimonial source and the CSL referral options. New copy: lead with Montreal, mention Côte Saint-Luc as home base. After a wording change run `python3 scripts/build_fr_page.py`, `python3 scripts/check_site.py` and `python3 scripts/check_content_sync.py`; keep `FR_TITLE`/`FR_DESC` in `scripts/build_fr_page.py` equal to the French strings in `js/language.js`.
+
+## Fix how a page looks on a phone
+Styles are split by part of the page; never edit `css/styles.css` (generated from these on push).
+- Layout at phone or tablet width: `css/responsive.css` (about 7 KB; breakpoints 1200, 1024 and 768 px). Most phone fixes go here.
+- Cards, pricing, testimonials, FAQ, contact and other sections: `css/sections.css` (about 11 KB).
+- Top menu and language switch: `css/nav.css`; hero: `css/hero.css`; fonts and shared spacing: `css/base.css`.
+All are small enough to open whole: `https://raw.githubusercontent.com/imetrobert/aiwithrobert/main/css/FILE.css`.
+Ask Robert for the page address, the phone (iPhone model is enough) and a screenshot or a description of what is wrong.
+Prefer adding a rule inside the existing `@media (max-width: 768px)` block of `responsive.css` over changing a desktop rule.
+The robot rebuilds `css/styles.css` before its checks. After it is green, Robert force-reloads the page on the phone.

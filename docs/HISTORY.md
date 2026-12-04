@@ -22,3 +22,4 @@ seniors.aiwithrobert.com (repo imetrobert/aiwithrobert): bilingual EN/FR static 
 - 2026-12-02: change-file robot live test in this repo (line added by the robot).
 - 2026-12-03: change-file robot test after the build-check update (no site change).
 - 2026-12-03: new .github/workflows/red-log.yml: when any workflow here fails, the shared robot in aiwithrobert-root writes its error lines to docs/LAST-RED-RUN.md (free Claude reads that instead of Robert copying logs). Change files may use REPLACE ALL IN (same text in many files). The robot rebuilds the bundle, CSS and French page (scripts/build_bundles.sh) before its checks.
+- 2026-12-03: recipe "Fix how a page looks on a phone" added to docs/common-edits.md.
