@@ -24,3 +24,5 @@ seniors.aiwithrobert.com (repo imetrobert/aiwithrobert): bilingual EN/FR static 
 - 2026-12-03: new .github/workflows/red-log.yml: when any workflow here fails, the shared robot in aiwithrobert-root writes its error lines to docs/LAST-RED-RUN.md (free Claude reads that instead of Robert copying logs). Change files may use REPLACE ALL IN (same text in many files). The robot rebuilds the bundle, CSS and French page (scripts/build_bundles.sh) before its checks.
 - 2026-12-03: recipe "Fix how a page looks on a phone" added to docs/common-edits.md.
 - 2026-12-04: change-file robot run to replace the deliberate failed test run of 2026-12-03 (no site change).
+- 2026-12-05: price recipe heading is now just "Change a price" (its page name in the hub held the prices, so changing a price would have broken the prompt link); the replace-everywhere block now also updates the CLAUDE.md "Prices:" line.
+- 2026-12-05: "Clean merged branches" now also runs by itself every Sunday (same file in every repo) and never deletes restore/* branches; before, it only ran when tapped, so about 30 merged branches had piled up across the repos.

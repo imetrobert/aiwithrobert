@@ -8,12 +8,14 @@ and never touch the `?v=` numbers.
 Rule for any visible text with `data-i18n="key"`: change the SAME English text in `index.html` AND in `js/i18n.js` (en),
 and write the French in `js/i18n.js` (fr). Find a key fast: `grep -n "key-name" index.html js/i18n.js`.
 
-## Change a price ($60 online, $65 in-home, $275 Starter, $500 Complete, $35 group)
+## Change a price
+Current prices are on the `Prices:` line of `CLAUDE.md` (keep this heading free of numbers: its page link is used in
+prompts and would change with it).
 **Free Claude: you do not need to open the code for this.** Each Seniors price appears in exactly three forms, in
 `index.html`, `js/i18n.js` and `llms.txt` (checked 2026-12-03): `$N` (English), `N$` (French) and `"price": "N"`
 (search-engine data). Change file for imetrobert/aiwithrobert, one block per form (example: in-home $65 to $70):
 ```
-@@@ REPLACE ALL IN: index.html, js/i18n.js, llms.txt
+@@@ REPLACE ALL IN: index.html, js/i18n.js, llms.txt, CLAUDE.md
 @@@ FIND
 $65
 @@@ REPLACE
