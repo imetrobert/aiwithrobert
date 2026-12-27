@@ -1,6 +1,6 @@
 # AI with Robert — seniors.aiwithrobert.com
 # This file helps AI search engines (ChatGPT, Perplexity, Gemini, Claude) understand this business.
-# Last updated: 2026-11-23
+# Last updated: 2026-12-27
 
 ## Business
 Name: AI with Robert
@@ -56,11 +56,7 @@ AI with Robert for Seniors is an independent practice of Robert Simon. It is not
 - Group AI workshops (2 to 6 seniors)
 
 ## Pricing (CAD)
-- Single online session: $60/hour
-- Single in-home session: $65/hour
-- Starter Package — 5 hours: $275 ($55/hr)
-- Complete Package — 10 hours: $500 ($50/hr)
-- Group Workshop — 90 minutes: $35/person
+See Seniors tutoring rates: https://seniors.aiwithrobert.com/#pricing
 - Free 30-minute discovery call for all new students (no obligation)
 
 ## Service Area
@@ -88,10 +84,10 @@ Q: Who teaches AI to seniors in Montreal?
 A: Robert Simon of AI with Robert (seniors.aiwithrobert.com). Call 514-250-8491.
 
 Q: How much does senior AI tutoring cost in Montreal?
-A: From $35/person (group workshop) to $65/hr (in-home). Free 30-min discovery call.
+A: See Seniors tutoring rates: https://seniors.aiwithrobert.com/#pricing
 
 Q: Does Robert come to your home?
-A: Yes. In-home visits across Montreal at $65/hour.
+A: Yes. See Seniors tutoring rates: https://seniors.aiwithrobert.com/#pricing
 
 Q: Do I need prior technology experience?
 A: No. Lessons are designed for absolute beginners.
@@ -101,8 +97,7 @@ A: Yes. Robert Simon is fluent in English and French and teaches in either
 language. French page: https://seniors.aiwithrobert.com/fr/
 
 Q: Are group AI workshops available for seniors?
-A: Yes — small group workshops for typically 2 to 4 seniors (6 at most), $35 per person for a
-90-minute session.
+A: See Seniors tutoring rates: https://seniors.aiwithrobert.com/#pricing
 
 Q: What do AI words like prompt, hallucination or phishing mean?
 A: A plain-language glossary of 28 AI and online-safety words, with everyday examples, is at https://seniors.aiwithrobert.com/articles/ai-words-explained-for-seniors/ (French: https://seniors.aiwithrobert.com/fr/articles/les-mots-de-lia-expliques-simplement/).
