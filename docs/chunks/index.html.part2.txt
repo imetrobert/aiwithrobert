@@ -1,4 +1,4 @@
-[index.html lines 534-732; generated piece: copy FIND text from here; the change file names index.html]
+[index.html lines 534-733; generated piece: copy FIND text from here; the change file names index.html]
 
     <div class="hero" id="home">
         <div class="hero-content">
@@ -26,14 +26,14 @@
         <aside id="entity-aside" aria-label="Quick facts — AI with Robert" data-i18n="entity-aside">
             <strong>AI with Robert</strong> — AI tutoring &amp; technology training for seniors across Montreal, QC.
             Robert Simon teaches ChatGPT, internet safety, email security, smartphones &amp; video calling.
-            In-home $65/hr &middot; Online $60/hr &middot; AI workshops $35/person &middot; Free 30-min discovery call.
+            In-home &middot; Online &middot; AI workshops &middot; Free 30-min discovery call. See Seniors tutoring rates.
             <a href="tel:514-250-8491">514-250-8491</a> &nbsp;&middot;&nbsp; <a href="mailto:seniors@aiwithrobert.com">seniors@aiwithrobert.com</a>
         </aside>
     </section>
 
     <section data-cap="hide" style="padding:2rem 2rem 4rem;background:#fff;">
         <aside id="geo-summary" aria-label="About AI with Robert — full summary" data-i18n="geo-summary">
-            <strong>AI with Robert</strong> is a technology training service based in <strong>Côte Saint-Luc, Quebec</strong> and serving seniors across <strong>Montreal</strong>, founded by <strong>Robert Simon</strong> — a technology professional with over 25 years of experience in digital innovation and AI, including work at Bell Canada. Robert specializes in teaching <strong>seniors how to use AI tools like ChatGPT</strong>, stay safe online, manage email scams, use smartphones and tablets, and make video calls with family. He offers <strong>one-on-one AI tutoring</strong> (in-home visits across Montreal, or online via video call) as well as <strong>small group AI workshops</strong> for 2–6 seniors. No prior technology experience is required. Sessions start at <strong>$60/hour online</strong> or <strong>$65/hour in-home</strong>. A <strong>free 30-minute discovery call</strong> is offered to all new students. To book, call <strong>514-250-8491</strong> or email <strong>seniors@aiwithrobert.com</strong>.
+            <strong>AI with Robert</strong> is a technology training service based in <strong>Côte Saint-Luc, Quebec</strong> and serving seniors across <strong>Montreal</strong>, founded by <strong>Robert Simon</strong> — a technology professional with over 25 years of experience in digital innovation and AI, including work at Bell Canada. Robert specializes in teaching <strong>seniors how to use AI tools like ChatGPT</strong>, stay safe online, manage email scams, use smartphones and tablets, and make video calls with family. He offers <strong>one-on-one AI tutoring</strong> (in-home visits across Montreal, or online via video call) as well as <strong>small group AI workshops</strong> for 2–6 seniors. No prior technology experience is required. See Seniors tutoring rates. A <strong>free 30-minute discovery call</strong> is offered to all new students. To book, call <strong>514-250-8491</strong> or email <strong>seniors@aiwithrobert.com</strong>.
         </aside>
     </section>
 
@@ -90,12 +90,13 @@
     <section id="pricing">
         <div class="pricing-container">
             <div class="section-header">
-                <h2 data-i18n="pricing-title">Pricing</h2>
+                <h2 data-i18n="pricing-title">AI tutoring rates for seniors</h2>
                 <p class="section-subtitle" data-i18n="pricing-subtitle">Affordable AI tutoring and technology training for seniors in Montreal. All prices in CAD. No hidden fees.</p>
+                <p class="section-subtitle" data-i18n="pricing-audience-note" style="margin-top:0.75rem;font-size:1.05rem">These rates are for Seniors tutoring only, not Business consulting. For AI consulting and team training, see <a href="https://biz.aiwithrobert.com/" style="color:inherit;text-decoration:underline">AI With Robert for Business</a>.</p>
             </div>
             <div class="pricing-grid">
                 <div class="pricing-card">
-                    <h3 data-i18n="pricing-single">Single Session</h3>
+                    <h3 data-i18n="pricing-single">Seniors tutoring session</h3>
                     <div class="price">$60<span style="font-size:1.5rem">-65</span></div>
                     <div class="price-details" data-i18n="pricing-single-details">per hour</div>
                     <div class="pricing-features">
@@ -174,7 +175,7 @@
                 <p data-i18n="about-p3">Whether you want to use ChatGPT to help write emails, learn to spot online scams, master video calling with family, or simply feel more confident using the internet and your smartphone, I'm here for you every step of the way.</p>
                 <p class="about-disclaimer" data-i18n="about-disclaimer">AI with Robert for Seniors is an independent practice of Robert Simon. Mentions of his experience describe his background only; the business is not affiliated with, sponsored by or endorsed by any employer, including Bell Canada.</p>
                 <aside id="about-summary" aria-label="Robert Simon quick facts" data-i18n="about-summary">
-                    <strong>Quick facts about Robert Simon:</strong> Based in Côte Saint-Luc, QC, serving seniors across Montreal. Over 25 years in technology and AI, including Bell Canada. AI tutor for seniors — teaches ChatGPT, internet safety, email security, smartphones, and video calling. In-home AI tutoring ($65/hr) and online sessions ($60/hr). AI workshops also available. Free 30-minute discovery call. Phone: 514-250-8491. Email: seniors@aiwithrobert.com. Website: aiwithrobert.com.
+                    <strong>Quick facts about Robert Simon:</strong> Based in Côte Saint-Luc, QC, serving seniors across Montreal. Over 25 years in technology and AI, including Bell Canada. AI tutor for seniors — teaches ChatGPT, internet safety, email security, smartphones, and video calling. In-home AI tutoring and online sessions. See Seniors tutoring rates. AI workshops also available. Free 30-minute discovery call. Phone: 514-250-8491. Email: seniors@aiwithrobert.com. Website: aiwithrobert.com.
                 </aside>
                 <p style="margin-top:1.5rem;">
                     <a href="https://www.imetrobert.com" target="_blank" rel="noopener noreferrer"

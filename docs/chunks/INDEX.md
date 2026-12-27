@@ -5,19 +5,19 @@ then open ONLY that piece's link. Each piece is about 25 KB. To change code, cop
 text from the piece into a change file (FIND) for the REAL file named below, never docs/chunks/.
 Rebuilt automatically on every push (workflow "Chunks for free Claude").
 
-## index.html (72 KB, 878 lines)
+## index.html (72 KB, 879 lines)
 
 - part 1: lines 1-533 https://raw.githubusercontent.com/imetrobert/aiwithrobert/main/docs/chunks/index.html.part1.txt
   gtag
-- part 2: lines 534-732 https://raw.githubusercontent.com/imetrobert/aiwithrobert/main/docs/chunks/index.html.part2.txt
+- part 2: lines 534-733 https://raw.githubusercontent.com/imetrobert/aiwithrobert/main/docs/chunks/index.html.part2.txt
   services, pricing, video, about, testimonials
-- part 3: lines 733-878 https://raw.githubusercontent.com/imetrobert/aiwithrobert/main/docs/chunks/index.html.part3.txt
+- part 3: lines 734-879 https://raw.githubusercontent.com/imetrobert/aiwithrobert/main/docs/chunks/index.html.part3.txt
   contact, faq
 
-## js/i18n.js (31 KB, 411 lines)
+## js/i18n.js (31 KB, 413 lines)
 
-- part 1: lines 1-357 https://raw.githubusercontent.com/imetrobert/aiwithrobert/main/docs/chunks/js__i18n.js.part1.txt
-- part 2: lines 358-411 https://raw.githubusercontent.com/imetrobert/aiwithrobert/main/docs/chunks/js__i18n.js.part2.txt
+- part 1: lines 1-330 https://raw.githubusercontent.com/imetrobert/aiwithrobert/main/docs/chunks/js__i18n.js.part1.txt
+- part 2: lines 331-413 https://raw.githubusercontent.com/imetrobert/aiwithrobert/main/docs/chunks/js__i18n.js.part2.txt
 
 ## scripts/articles_data.py (37 KB, 372 lines)
 

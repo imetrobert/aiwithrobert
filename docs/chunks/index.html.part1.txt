@@ -338,7 +338,7 @@
           "name": "How much does senior AI tutoring cost in Montreal?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Single online $60/hr, in-home $65/hr, Starter Package 5hrs $275, Complete Package 10hrs $500, Group Workshop 90min $35/person. Free 30-min discovery call."
+            "text": "Free 30-min discovery call. See Seniors tutoring rates: https://seniors.aiwithrobert.com/#pricing"
           }
         },
         {
@@ -346,7 +346,7 @@
           "name": "Does Robert Simon come to your home for AI tutoring?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. In-home AI tutoring visits across Montreal at $65/hour. Online sessions also available at $60/hour."
+            "text": "Yes. In-home AI tutoring visits across Montreal. Online sessions also available. See Seniors tutoring rates: https://seniors.aiwithrobert.com/#pricing"
           }
         },
         {
