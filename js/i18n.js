@@ -23,7 +23,7 @@ const translations = {
     /* ── Hero ── */
     'hero-title':   'AI &amp; Technology Training for Seniors in Montreal',
     'hero-tagline': 'Patient, personalized AI tutoring and internet training for seniors across Montreal, Quebec.<br>Learn ChatGPT, online safety, and essential digital skills with confidence.',
-    'hero-area-note': 'Serving seniors across all of Montreal — including Côte Saint-Luc, Hampstead, NDG, and Westmount — in person or online.',
+    'hero-area-note': 'Serving seniors across all of Montreal — including Côte Saint-Luc, Hampstead, NDG, Westmount, Montreal-Ouest, Côte-des-Neiges, and Pointe-Claire — in person or online.',
     'hero-cta':     'Start Your Free Discovery Call',
 
     /* ── Stats ── */
@@ -173,7 +173,7 @@ const translations = {
     'faq-a-chatgpt':    'Seniors across Montreal can learn ChatGPT with Robert Simon through one-on-one AI tutoring sessions — in-home or via video call. Step-by-step, no jargon, no prior tech experience required. Free 30-minute discovery call — call <strong>514-250-8491</strong>. <a href="#pricing">See Seniors tutoring rates</a>.',
 
     'faq-q-areas':      'What areas near Montreal does AI with Robert serve?',
-    'faq-a-areas':      'AI with Robert serves seniors <strong>across all of Montreal</strong>, including <strong>Côte Saint-Luc, Hampstead, NDG (Notre-Dame-de-Grâce), Westmount</strong>, and every other neighborhood. Online sessions available anywhere in Quebec.',
+    'faq-a-areas':      'AI with Robert serves seniors <strong>across all of Montreal</strong>, including <strong>Côte Saint-Luc, Hampstead, NDG (Notre-Dame-de-Grâce), Westmount, Montreal-Ouest, Côte-des-Neiges, Pointe-Claire</strong>, and every other neighborhood. Online sessions available anywhere in Quebec.',
 
     'faq-q-cost':       'How much does senior AI tutoring cost in Montreal?',
     'faq-a-cost':       '<a href="#pricing">See Seniors tutoring rates</a>. Free 30-minute discovery call for all new students.',
@@ -205,7 +205,7 @@ const translations = {
     'footer-services': 'ChatGPT lessons • Internet safety • Online skills • Email security',
     'footer-rights':   'All rights reserved.',
     'footer-hub-link':   'AI with Robert main site',
-    'footer-serving':  'Serving all of Montreal, including Côte Saint-Luc, Hampstead, NDG &amp; Westmount',
+    'footer-serving':  'Serving all of Montreal, including Côte Saint-Luc, Hampstead, NDG, Westmount, Montreal-Ouest, Côte-des-Neiges &amp; Pointe-Claire',
     'footer-guides':   '<strong>Guides:</strong> <a href="/articles/is-ai-safe-for-seniors/">Is AI safe for seniors?</a> · <a href="/articles/what-to-expect-private-ai-tutor/">What to expect from a tutor</a> · <a href="/articles/chatgpt-vs-google/">ChatGPT vs Google</a> · <a href="/articles/ai-workshops-for-libraries-and-community-groups/">Workshops for groups</a> · <a href="/articles/ai-words-explained-for-seniors/">AI words explained</a>',
   },
 
@@ -224,7 +224,7 @@ const translations = {
     /* ── Hero ── */
     'hero-title':   'Accompagnement en IA et Technologie pour Aînés à Montréal',
     'hero-tagline': "Une approche patiente et personnalisée pour maîtriser l'IA et le monde numérique partout à Montréal, au Québec.<br>Apprenez ChatGPT, la sécurité en ligne et les outils digitaux essentiels en toute confiance.",
-    'hero-area-note': "Au service des aînés de tout Montréal — y compris Côte Saint-Luc, Hampstead, NDG et Westmount — en personne ou en ligne.",
+    'hero-area-note': "Au service des aînés de tout Montréal — y compris Côte Saint-Luc, Hampstead, NDG, Westmount, Montréal-Ouest, Côte-des-Neiges et Pointe-Claire — en personne ou en ligne.",
     'hero-cta':     'Réservez votre appel découverte gratuit',
 
     /* ── Stats ── */
@@ -374,7 +374,7 @@ const translations = {
     'faq-a-chatgpt':    "Les aînés peuvent apprendre ChatGPT avec Robert Simon lors de séances de tutorat IA individuelles — à domicile ou par appel vidéo. Étape par étape, sans jargon. Aucune expérience requise. Appel découverte gratuit au <strong>514-250-8491</strong>. <a href=\"#pricing\">Voir les tarifs du tutorat pour aînés</a>.",
 
     'faq-q-areas':      'Quelles zones près de Montréal AI with Robert dessert-il?',
-    'faq-a-areas':      "AI with Robert dessert les aînés de <strong>tout Montréal</strong>, y compris <strong>Côte Saint-Luc, Hampstead, NDG (Notre-Dame-de-Grâce), Westmount</strong> et tous les autres quartiers. Séances en ligne disponibles partout au Québec.",
+    'faq-a-areas':      "AI with Robert dessert les aînés de <strong>tout Montréal</strong>, y compris <strong>Côte Saint-Luc, Hampstead, NDG (Notre-Dame-de-Grâce), Westmount, Montréal-Ouest, Côte-des-Neiges, Pointe-Claire</strong> et tous les autres quartiers. Séances en ligne disponibles partout au Québec.",
 
     'faq-q-cost':       'Combien coûte le tutorat IA pour aînés à Montréal?',
     'faq-a-cost':       '<a href="#pricing">Voir les tarifs du tutorat pour aînés</a>. Appel découverte gratuit de 30 minutes.',
@@ -406,7 +406,7 @@ const translations = {
     'footer-services': 'Cours ChatGPT • Sécurité Internet • Compétences Numériques • Sécurité Courriels',
     'footer-rights':   'Tous droits réservés.',
     'footer-hub-link':   'Site principal AI with Robert',
-    'footer-serving':  'Desservant tout Montréal, y compris Côte Saint-Luc, Hampstead, NDG &amp; Westmount',
+    'footer-serving':  'Desservant tout Montréal, y compris Côte Saint-Luc, Hampstead, NDG, Westmount, Montréal-Ouest, Côte-des-Neiges &amp; Pointe-Claire',
     'footer-guides':   '<strong>Guides :</strong> <a href="/fr/articles/lia-est-elle-securitaire-pour-les-aines/">L’IA est-elle sécuritaire?</a> · <a href="/fr/articles/ce-quon-apprend-avec-un-tuteur-prive-en-ia/">À quoi s’attendre avec un tuteur</a> · <a href="/fr/articles/chatgpt-ou-google/">ChatGPT ou Google</a> · <a href="/fr/articles/ateliers-ia-bibliotheques-groupes-communautaires/">Ateliers pour groupes</a> · <a href="/fr/articles/les-mots-de-lia-expliques-simplement/">Les mots de l’IA</a>',
   }
 
