@@ -1,0 +1,20 @@
+@@@ FILE: js/i18n.js
+@@@ FIND
+    'pricing-audience-note': 'These rates are for Seniors tutoring only, not Business consulting. For AI consulting and team training, see <a href="https://biz.aiwithrobert.com/" style="color:inherit;text-decoration:underline">AI With Robert for Business</a>.',
+@@@ REPLACE
+    'pricing-audience-note': 'These rates are for Seniors tutoring only, not Business consulting. For AI consulting and team training, see <a href="https://biz.aiwithrobert.com/?lang=en" style="color:inherit;text-decoration:underline">AI With Robert for Business</a>.',
+@@@ END
+@@@ FIND
+    'pricing-audience-note': 'Ces tarifs s\'appliquent uniquement au tutorat pour aînés, et non aux services-conseils aux entreprises. Pour la consultation en IA et la formation d\'équipe, voir <a href="https://biz.aiwithrobert.com/fr/" style="color:inherit;text-decoration:underline">AI With Robert pour entreprises</a>.',
+@@@ REPLACE
+    'pricing-audience-note': 'Ces tarifs s\'appliquent uniquement au tutorat pour aînés, et non aux services-conseils aux entreprises. Pour la consultation en IA et la formation d\'équipe, voir <a href="https://biz.aiwithrobert.com/?lang=en" style="color:inherit;text-decoration:underline">AI With Robert pour entreprises</a>.',
+@@@ END
+@@@ FILE: index.html
+@@@ FIND
+                <p class="section-subtitle" data-i18n="pricing-audience-note" style="margin-top:0.75rem;font-size:1.05rem">These rates are for Seniors tutoring only, not Business consulting. For AI consulting and team training, see <a href="https://biz.aiwithrobert.com/" style="color:inherit;text-decoration:underline">AI With Robert for Business</a>.</p>
+@@@ REPLACE
+                <p class="section-subtitle" data-i18n="pricing-audience-note" style="margin-top:0.75rem;font-size:1.05rem">These rates are for Seniors tutoring only, not Business consulting. For AI consulting and team training, see <a href="https://biz.aiwithrobert.com/?lang=en" style="color:inherit;text-decoration:underline">AI With Robert for Business</a>.</p>
+@@@ END
+@@@ APPEND: docs/HISTORY.md
+- 2026-12-27: the price section note links to the Business site with ?lang=en from both languages, so it always opens in English.
+@@@ END
