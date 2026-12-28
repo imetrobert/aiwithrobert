@@ -1,0 +1,13 @@
+@@@ FILE: index.html
+@@@ FIND
+        "https://www.youtube.com/@AIwithRobertforSeniors",
+        "https://maps.app.goo.gl/XCDgdcPYrzbKkA5C7"
+@@@ REPLACE
+        "https://www.youtube.com/@AIwithRobertforSeniors",
+        "https://maps.app.goo.gl/XCDgdcPYrzbKkA5C7",
+        "https://www.linkedin.com/company/aiwithrobert/"
+@@@ END
+
+@@@ APPEND: docs/HISTORY.md
+- 2026-12-28: added the LinkedIn company page to the Seniors business's own sameAs list, to match the Business site and the hub.
+@@@ END
