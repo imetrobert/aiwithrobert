@@ -85,9 +85,9 @@ function setLanguage(lang) {
     // Must stay byte-identical to FR_TITLE/FR_DESC in scripts/build_fr_page.py,
     // which bakes them into /fr/. Title <= 60 chars, description <= 155, or
     // search engines truncate them and Bing flags an SEO error.
-    document.title = 'AI with Robert pour aînés — Tutoriel IA, Montréal';
+    document.title = 'AI with Robert pour aînés — Tutorat IA, Montréal';
     document.querySelector('meta[name="description"]').setAttribute('content',
-      'Tutoriel IA pour aînés partout à Montréal. Apprenez ChatGPT et la sécurité en ligne, à votre rythme. Appel découverte gratuit. 514-250-8491.');
+      'Tutorat IA pour aînés partout à Montréal. Apprenez ChatGPT et la sécurité en ligne, à votre rythme. Appel découverte gratuit. 514-250-8491.');
     document.documentElement.lang = 'fr';
   } else {
     // Must stay byte-identical to the <title>/<meta name="description"> in

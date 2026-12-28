@@ -242,7 +242,7 @@ const translations = {
     'services-subtitle': "Un accompagnement sur mesure pour les aînés de Montréal. Sans jargon, avec patience—des compétences pratiques pour rester connecté et autonome en ligne.",
 
     'service1-title':  'Cours Particuliers IA et Internet',
-    'service1-desc':   'Tutoriel IA sur mesure à Montréal :',
+    'service1-desc':   'Tutorat IA sur mesure à Montréal :',
     'service1-item1':  "Maîtriser ChatGPT et les outils d'écriture IA",
     'service1-item2':  'Créer des images par intelligence artificielle',
     'service1-item3':  'Sécurité des courriels et protection contre les fraudes',
@@ -260,7 +260,7 @@ const translations = {
     'service2-item6':  'Progressez ensemble',
 
     'service3-title':  "Flexibilité de l'Apprentissage",
-    'service3-desc':   "Tutoriel IA adapté à votre emploi du temps :",
+    'service3-desc':   "Tutorat IA adapté à votre emploi du temps :",
     'service3-item1':  'Visites à domicile partout à Montréal',
     'service3-item2':  'Séances en ligne par appel vidéo',
     'service3-item3':  'Apprentissage à votre propre rythme',
@@ -270,7 +270,7 @@ const translations = {
 
     /* ── Pricing section ── */
     'pricing-title':    'Tarifs du tutorat en IA pour aînés',
-    'pricing-subtitle': 'Tutoriel IA et formation technologique abordables pour les aînés à Montréal. Prix en CAD. Aucun frais caché.',
+    'pricing-subtitle': 'Tutorat IA et formation technologique abordables pour les aînés à Montréal. Prix en CAD. Aucun frais caché.',
     'pricing-audience-note': 'Ces tarifs s\'appliquent uniquement au tutorat pour aînés, et non aux services-conseils aux entreprises. Pour la consultation en IA et la formation d\'équipe, voir <a href="https://biz.aiwithrobert.com/?lang=en" style="color:inherit;text-decoration:underline">AI With Robert pour entreprises</a>.',
 
     'pricing-single':         'Séance de tutorat pour aînés',
@@ -325,8 +325,8 @@ const translations = {
 
     /* ── Contact section ── */
     'contact-title':     'Contact',
-    'contact-subtitle':  "Besoin d'un tutoriel IA ou d'aide technologique à Montréal ? Remplissez le formulaire ci-dessous ou envoyez-moi un courriel.",
-    'contact-heading':   'Tutoriel IA &amp; Formation Technologique à Montréal et ses Environs',
+    'contact-subtitle':  "Besoin d'un tutorat IA ou d'aide technologique à Montréal ? Remplissez le formulaire ci-dessous ou envoyez-moi un courriel.",
+    'contact-heading':   'Tutorat IA &amp; Formation Technologique à Montréal et ses Environs',
     'contact-call-note': "Appelez-moi pour toute question ou pour fixer votre appel découverte gratuit",
 
     /* ── Contact form ── */
@@ -365,18 +365,18 @@ const translations = {
 
     /* ── FAQ section ── */
     'faq-title':    'Questions Fréquentes',
-    'faq-subtitle': "Tout ce qu'il faut savoir sur le tutoriel IA et la formation technologique avec Robert à Montréal.",
+    'faq-subtitle': "Tout ce qu'il faut savoir sur le tutorat IA et la formation technologique avec Robert à Montréal.",
 
-    'faq-q-who':        "Qui offre du tutoriel IA et de la formation technologique aux aînés à Montréal?",
+    'faq-q-who':        "Qui offre du tutorat IA et de la formation technologique aux aînés à Montréal?",
     'faq-a-who':        "<strong>Robert Simon</strong> d'AI with Robert (seniors.aiwithrobert.com) est tuteur IA et instructeur technologique basé à Côte Saint-Luc et au service de tout Montréal. Leçons personnalisées et patientes couvrant ChatGPT, sécurité Internet, courriels et smartphones. Contactez-le au <strong>514-250-8491</strong> ou <strong>seniors@aiwithrobert.com</strong>.",
 
     'faq-q-chatgpt':    "Comment un aîné peut-il apprendre à utiliser ChatGPT à Montréal?",
-    'faq-a-chatgpt':    "Les aînés peuvent apprendre ChatGPT avec Robert Simon lors de séances de tutoriel IA individuelles — à domicile ou par appel vidéo. Étape par étape, sans jargon. Aucune expérience requise. Appel découverte gratuit au <strong>514-250-8491</strong>. <a href=\"#pricing\">Voir les tarifs du tutorat pour aînés</a>.",
+    'faq-a-chatgpt':    "Les aînés peuvent apprendre ChatGPT avec Robert Simon lors de séances de tutorat IA individuelles — à domicile ou par appel vidéo. Étape par étape, sans jargon. Aucune expérience requise. Appel découverte gratuit au <strong>514-250-8491</strong>. <a href=\"#pricing\">Voir les tarifs du tutorat pour aînés</a>.",
 
     'faq-q-areas':      'Quelles zones près de Montréal AI with Robert dessert-il?',
     'faq-a-areas':      "AI with Robert dessert les aînés de <strong>tout Montréal</strong>, y compris <strong>Côte Saint-Luc, Hampstead, NDG (Notre-Dame-de-Grâce), Westmount</strong> et tous les autres quartiers. Séances en ligne disponibles partout au Québec.",
 
-    'faq-q-cost':       'Combien coûte le tutoriel IA pour aînés à Montréal?',
+    'faq-q-cost':       'Combien coûte le tutorat IA pour aînés à Montréal?',
     'faq-a-cost':       '<a href="#pricing">Voir les tarifs du tutorat pour aînés</a>. Appel découverte gratuit de 30 minutes.',
 
     'faq-q-experience': 'Faut-il avoir des connaissances préalables en technologie?',
@@ -385,8 +385,8 @@ const translations = {
     'faq-q-safe':       "Est-il sécuritaire pour les aînés d'utiliser ChatGPT et les outils IA?",
     'faq-a-safe':       "Oui, avec de bonnes habitudes — mais aucun outil IA n'est sans risque et aucun ne peut garantir la détection d'une arnaque. Chaque leçon couvre <strong>la sensibilisation aux arnaques, les paramètres de confidentialité, et comment utiliser les outils IA sans partager d'informations personnelles sensibles</strong>, ainsi que l'habitude de vérifier ce qui est important.",
 
-    'faq-q-home':       'Robert se déplace-t-il à domicile pour le tutoriel IA?',
-    'faq-a-home':       'Oui. Robert effectue des <strong>visites à domicile pour tutoriel IA et formation technologique</strong> partout à Montréal. Des séances en ligne par appel vidéo sont également disponibles. <a href="#pricing">Voir les tarifs du tutorat pour aînés</a>.',
+    'faq-q-home':       'Robert se déplace-t-il à domicile pour le tutorat IA?',
+    'faq-a-home':       'Oui. Robert effectue des <strong>visites à domicile pour tutorat IA et formation technologique</strong> partout à Montréal. Des séances en ligne par appel vidéo sont également disponibles. <a href="#pricing">Voir les tarifs du tutorat pour aînés</a>.',
 
     'faq-q-group':      "Les aînés peuvent-ils participer à des ateliers IA en groupe à Montréal?",
     'faq-a-group':      "Oui. AI with Robert propose des <strong>ateliers IA de groupe</strong> pour de petits groupes, généralement de 2 à 4 aînés (6 au maximum), en <strong>séances de 90 minutes</strong>. Les groupes peuvent se former entre amis, voisins ou membres de la famille. <a href=\"#pricing\">Voir les tarifs du tutorat pour aînés</a>.",
@@ -398,11 +398,11 @@ const translations = {
     'faq-a-free':       "Oui. Robert offre un <strong>appel découverte gratuit de 30 minutes</strong> à tous les nouveaux élèves. Sans pression ni engagement. Appelez le <strong>514-250-8491</strong> ou remplissez le formulaire de contact.",
 
     /* ── Asides ── */
-    'entity-aside': '<strong>AI with Robert</strong> — Tutoriel IA &amp; formation technologique pour aînés à Montréal, QC. Robert Simon enseigne ChatGPT, sécurité Internet, sécurité des courriels, smartphones &amp; appels vidéo. À domicile · En ligne · Ateliers IA · Appel découverte gratuit 30 min. Voir les tarifs du tutorat pour aînés. <a href="tel:514-250-8491">514-250-8491</a> &nbsp;·&nbsp; <a href="mailto:seniors@aiwithrobert.com">seniors@aiwithrobert.com</a>',
-    'geo-summary':  "<strong>AI with Robert</strong> est un service de tutoriel IA et formation technologique basé à <strong>Côte Saint-Luc, Québec</strong> et au service des aînés de tout <strong>Montréal</strong>, fondé par <strong>Robert Simon</strong> — plus de 25 ans d'expérience en IA et innovation numérique, dont chez Bell Canada. Robert enseigne aux <strong>aînés comment utiliser ChatGPT</strong>, rester en sécurité en ligne, détecter les arnaques, utiliser les smartphones et faire des appels vidéo. Il offre des <strong>séances de tutoriel IA individuelles</strong> (à domicile ou en ligne) et des <strong>ateliers IA de groupe</strong> pour 2–6 aînés. Voir les tarifs du tutorat pour aînés. <strong>Appel découverte gratuit de 30 minutes</strong>. Appelez le <strong>514-250-8491</strong> ou écrivez à <strong>seniors@aiwithrobert.com</strong>.",
+    'entity-aside': '<strong>AI with Robert</strong> — Tutorat IA &amp; formation technologique pour aînés à Montréal, QC. Robert Simon enseigne ChatGPT, sécurité Internet, sécurité des courriels, smartphones &amp; appels vidéo. À domicile · En ligne · Ateliers IA · Appel découverte gratuit 30 min. Voir les tarifs du tutorat pour aînés. <a href="tel:514-250-8491">514-250-8491</a> &nbsp;·&nbsp; <a href="mailto:seniors@aiwithrobert.com">seniors@aiwithrobert.com</a>',
+    'geo-summary':  "<strong>AI with Robert</strong> est un service de tutorat IA et formation technologique basé à <strong>Côte Saint-Luc, Québec</strong> et au service des aînés de tout <strong>Montréal</strong>, fondé par <strong>Robert Simon</strong> — plus de 25 ans d'expérience en IA et innovation numérique, dont chez Bell Canada. Robert enseigne aux <strong>aînés comment utiliser ChatGPT</strong>, rester en sécurité en ligne, détecter les arnaques, utiliser les smartphones et faire des appels vidéo. Il offre des <strong>séances de tutorat IA individuelles</strong> (à domicile ou en ligne) et des <strong>ateliers IA de groupe</strong> pour 2–6 aînés. Voir les tarifs du tutorat pour aînés. <strong>Appel découverte gratuit de 30 minutes</strong>. Appelez le <strong>514-250-8491</strong> ou écrivez à <strong>seniors@aiwithrobert.com</strong>.",
 
     /* ── Footer ── */
-    'footer-tagline':  'Tutoriel IA &amp; Formation Technologique pour Aînés à Montréal, Québec',
+    'footer-tagline':  'Tutorat IA &amp; Formation Technologique pour Aînés à Montréal, Québec',
     'footer-services': 'Cours ChatGPT • Sécurité Internet • Compétences Numériques • Sécurité Courriels',
     'footer-rights':   'Tous droits réservés.',
     'footer-hub-link':   'Site principal AI with Robert',
