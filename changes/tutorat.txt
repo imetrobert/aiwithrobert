@@ -1,0 +1,15 @@
+@@@ REPLACE ALL IN: js/i18n.js, js/language.js, scripts/build_fr_page.py
+@@@ FIND
+Tutoriel
+@@@ REPLACE
+Tutorat
+@@@ END
+@@@ REPLACE ALL IN: js/i18n.js, js/language.js, scripts/build_fr_page.py
+@@@ FIND
+tutoriel
+@@@ REPLACE
+tutorat
+@@@ END
+@@@ APPEND: docs/HISTORY.md
+- 2026-12-27: French wording: the tutoring service is now called "tutorat" everywhere (23 places said "tutoriel", which means a how-to tutorial). None was a real how-to, so none was left.
+@@@ END
