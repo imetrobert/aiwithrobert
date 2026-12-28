@@ -30,3 +30,4 @@ seniors.aiwithrobert.com (repo imetrobert/aiwithrobert): bilingual EN/FR static 
 - 2026-12-27: the price section note links to the Business site with ?lang=en from both languages, so it always opens in English.
 - 2026-12-27: French wording: the tutoring service is now called "tutorat" everywhere (23 places said "tutoriel", which means a how-to tutorial). None was a real how-to, so none was left.
 - 2026-12-28: added Montreal-Ouest, Côte-des-Neiges and Pointe-Claire to the service area (JSON-LD, hero, FAQ, footer, llms.txt, EN and FR). Video transcripts left as spoken.
+- 2026-12-28: added the LinkedIn company page to the Seniors business's own sameAs list, to match the Business site and the hub.
