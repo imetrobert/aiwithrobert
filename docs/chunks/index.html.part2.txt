@@ -1,11 +1,11 @@
-[index.html lines 534-733; generated piece: copy FIND text from here; the change file names index.html]
+[index.html lines 546-745; generated piece: copy FIND text from here; the change file names index.html]
 
     <div class="hero" id="home">
         <div class="hero-content">
             <img src="logo.PNG" alt="AI with Robert for Seniors logo" class="hero-logo" width="100" height="100" loading="eager">
             <h1 data-i18n="hero-title">AI &amp; Technology Training for Seniors in Montreal</h1>
             <p class="tagline" data-i18n="hero-tagline">Patient, personalized AI tutoring and internet training for seniors across Montreal, Quebec.<br>Learn ChatGPT, online safety, and essential digital skills with confidence.</p>
-            <p class="area-note" data-i18n="hero-area-note">Serving seniors across all of Montreal — including Côte Saint-Luc, Hampstead, NDG, and Westmount — in person or online.</p>
+            <p class="area-note" data-i18n="hero-area-note">Serving seniors across all of Montreal — including Côte Saint-Luc, Hampstead, NDG, Westmount, Montreal-Ouest, Côte-des-Neiges, and Pointe-Claire — in person or online.</p>
             <div class="hero-image-container">
                 <picture>
                     <source srcset="users.webp" type="image/webp">
