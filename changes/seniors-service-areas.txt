@@ -1,0 +1,96 @@
+@@@ FILE: index.html
+@@@ FIND
+          "name": "Westmount"
+        }
+      ],
+@@@ REPLACE
+          "name": "Westmount"
+        },
+        {
+          "@type": "City",
+          "name": "Montreal-Ouest"
+        },
+        {
+          "@type": "City",
+          "name": "Côte-des-Neiges"
+        },
+        {
+          "@type": "City",
+          "name": "Pointe-Claire"
+        }
+      ],
+@@@ END
+
+@@@ REPLACE ALL IN: index.html
+@@@ FIND
+Hampstead, NDG and Westmount. Online sessions
+@@@ REPLACE
+Hampstead, NDG, Westmount, Montreal-Ouest, Côte-des-Neiges and Pointe-Claire. Online sessions
+@@@ END
+
+@@@ REPLACE ALL IN: index.html, js/i18n.js
+@@@ FIND
+NDG, and Westmount — in person or online.
+@@@ REPLACE
+NDG, Westmount, Montreal-Ouest, Côte-des-Neiges, and Pointe-Claire — in person or online.
+@@@ END
+
+@@@ REPLACE ALL IN: js/i18n.js
+@@@ FIND
+NDG et Westmount — en personne ou en ligne.
+@@@ REPLACE
+NDG, Westmount, Montréal-Ouest, Côte-des-Neiges et Pointe-Claire — en personne ou en ligne.
+@@@ END
+
+@@@ REPLACE ALL IN: index.html, js/i18n.js
+@@@ FIND
+Westmount</strong>, and every other neighborhood.
+@@@ REPLACE
+Westmount, Montreal-Ouest, Côte-des-Neiges, Pointe-Claire</strong>, and every other neighborhood.
+@@@ END
+
+@@@ REPLACE ALL IN: js/i18n.js
+@@@ FIND
+Westmount</strong> et tous les autres quartiers.
+@@@ REPLACE
+Westmount, Montréal-Ouest, Côte-des-Neiges, Pointe-Claire</strong> et tous les autres quartiers.
+@@@ END
+
+@@@ REPLACE ALL IN: index.html, js/i18n.js
+@@@ FIND
+Serving all of Montreal, including Côte Saint-Luc, Hampstead, NDG &amp; Westmount
+@@@ REPLACE
+Serving all of Montreal, including Côte Saint-Luc, Hampstead, NDG, Westmount, Montreal-Ouest, Côte-des-Neiges &amp; Pointe-Claire
+@@@ END
+
+@@@ REPLACE ALL IN: js/i18n.js
+@@@ FIND
+Desservant tout Montréal, y compris Côte Saint-Luc, Hampstead, NDG &amp; Westmount
+@@@ REPLACE
+Desservant tout Montréal, y compris Côte Saint-Luc, Hampstead, NDG, Westmount, Montréal-Ouest, Côte-des-Neiges &amp; Pointe-Claire
+@@@ END
+
+@@@ REPLACE ALL IN: llms.txt
+@@@ FIND
+(Notre-Dame-de-Grâce), Westmount, and the rest
+@@@ REPLACE
+(Notre-Dame-de-Grâce), Westmount, Montreal-Ouest, Côte-des-Neiges, Pointe-Claire, and the rest
+@@@ END
+
+@@@ REPLACE ALL IN: llms.txt
+@@@ FIND
+NDG, Westmount, or anywhere
+@@@ REPLACE
+NDG, Westmount, Montreal-Ouest, Côte-des-Neiges, Pointe-Claire, or anywhere
+@@@ END
+
+@@@ REPLACE ALL IN: docs/common-edits.md
+@@@ FIND
+then Côte Saint-Luc, Hampstead, NDG, Westmount)
+@@@ REPLACE
+then Côte Saint-Luc, Hampstead, NDG, Westmount, Montreal-Ouest, Côte-des-Neiges, Pointe-Claire)
+@@@ END
+
+@@@ APPEND: docs/HISTORY.md
+- 2026-12-28: added Montreal-Ouest, Côte-des-Neiges and Pointe-Claire to the service area (JSON-LD, hero, FAQ, footer, llms.txt, EN and FR). Video transcripts left as spoken.
+@@@ END
