@@ -27,3 +27,4 @@ seniors.aiwithrobert.com (repo imetrobert/aiwithrobert): bilingual EN/FR static 
 - 2026-12-05: price recipe heading is now just "Change a price" (its page name in the hub held the prices, so changing a price would have broken the prompt link); the replace-everywhere block now also updates the CLAUDE.md "Prices:" line.
 - 2026-12-05: "Clean merged branches" now also runs by itself every Sunday (same file in every repo) and never deletes restore/* branches; before, it only ran when tapped, so about 30 merged branches had piled up across the repos.
 - 2026-12-27: Seniors rates now have one labelled home (price section, with a note that they are not Business rates); dollar figures removed from the four FAQ answers, the three summaries, the FAQ search data and llms.txt, which point to #pricing instead. No amount changed.
+- 2026-12-27: the price section note links to the Business site with ?lang=en from both languages, so it always opens in English.
