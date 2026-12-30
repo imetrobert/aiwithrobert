@@ -1,0 +1,9 @@
+@@@ APPEND: CLAUDE.md
+
+## Decisions and history
+Decisions and history (why things are the way they are; read only when asked why or before reversing a decision): `docs/HISTORY.md`.
+@@@ END
+@@@ APPEND: docs/HISTORY.md
+
+- 2026-12-30 [Instinct]: added the "Decisions and history" pointer above to CLAUDE.md, the same line the other five repos already carry, so a change starts by reading docs/HISTORY.md instead of re-deciding something already settled. No other file touched.
+@@@ END
