@@ -31,3 +31,5 @@ seniors.aiwithrobert.com (repo imetrobert/aiwithrobert): bilingual EN/FR static 
 - 2026-12-27: French wording: the tutoring service is now called "tutorat" everywhere (23 places said "tutoriel", which means a how-to tutorial). None was a real how-to, so none was left.
 - 2026-12-28: added Montreal-Ouest, Côte-des-Neiges and Pointe-Claire to the service area (JSON-LD, hero, FAQ, footer, llms.txt, EN and FR). Video transcripts left as spoken.
 - 2026-12-28: added the LinkedIn company page to the Seniors business's own sameAs list, to match the Business site and the hub.
+
+- 2026-12-30 [Instinct]: added the "Decisions and history" pointer above to CLAUDE.md, the same line the other five repos already carry, so a change starts by reading docs/HISTORY.md instead of re-deciding something already settled. No other file touched.
