@@ -1,0 +1,5 @@
+History note: free discovery call is now business-only
+
+@@@ APPEND: docs/HISTORY.md
+- 2027-01-01 [Claude]: Robert's decision: the free 30-minute discovery call / appel découverte gratuit offer is now business-only. Do not add it back to the Seniors site. Every such offer was removed in both languages (homepage, guide articles, llms.txt, meta, JSON-LD, FAQ) and replaced with booking wording "Book Your First Lesson" / "Réservez votre première leçon". Verified live on all pages, pricing and contact details unchanged. The intro video audio still mentions the free call; Robert accepts that for now.
+@@@ END
