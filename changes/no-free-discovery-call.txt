@@ -1,0 +1,342 @@
+Remove the free discovery call offer (EN and FR)
+
+@@@ REPLACE ALL IN: index.html, js/language.js
+@@@ FIND
+Learn ChatGPT & online safety. Free 30-min discovery call. 514-250-8491.
+@@@ REPLACE
+Learn ChatGPT & online safety. Call or email to book your first lesson. 514-250-8491.
+@@@ END
+
+@@@ REPLACE ALL IN: js/language.js
+@@@ FIND
+à votre rythme. Appel découverte gratuit. 514-250-8491.
+@@@ REPLACE
+à votre rythme. Réservez votre première leçon. 514-250-8491.
+@@@ END
+
+@@@ REPLACE ALL IN: scripts/build_fr_page.py
+@@@ FIND
+"et la sécurité en ligne, à votre rythme. Appel découverte gratuit. "
+@@@ REPLACE
+"et la sécurité en ligne, à votre rythme. Réservez votre première leçon. "
+@@@ END
+
+@@@ REPLACE ALL IN: scripts/build_fr_page.py
+@@@ FIND
+"numériques. Appel découverte gratuit. 514-250-8491.")
+@@@ REPLACE
+"numériques. Réservez votre première leçon. 514-250-8491.")
+@@@ END
+
+@@@ REPLACE ALL IN: index.html
+@@@ FIND
+and internet skills. Free discovery call. 514-250-8491.
+@@@ REPLACE
+and internet skills. Call or email to book your first lesson. 514-250-8491.
+@@@ END
+
+@@@ REPLACE ALL IN: index.html
+@@@ FIND
+NDG, and Westmount. Book a free discovery call. 514-250-8491.
+@@@ REPLACE
+NDG, and Westmount. 514-250-8491.
+@@@ END
+
+@@@ REPLACE ALL IN: index.html
+@@@ FIND
+"Free 30-min discovery call. See Seniors tutoring rates:
+@@@ REPLACE
+"Call or email to book your first lesson. See Seniors tutoring rates:
+@@@ END
+
+@@@ REPLACE ALL IN: index.html
+@@@ FIND
+digital skills with Robert Simon. Free 30-minute discovery call. 514-250-8491.
+@@@ REPLACE
+digital skills with Robert Simon. Call or email to book your first lesson. 514-250-8491.
+@@@ END
+
+@@@ REPLACE ALL IN: index.html, js/i18n.js
+@@@ FIND
+Start Your Free Discovery Call
+@@@ REPLACE
+Book Your First Lesson
+@@@ END
+
+@@@ REPLACE ALL IN: index.html
+@@@ FIND
+data-i18n="stat-free">Free</span>
+@@@ REPLACE
+data-i18n="stat-free">Book</span>
+@@@ END
+
+@@@ REPLACE ALL IN: index.html
+@@@ FIND
+data-i18n="stat-free-label">Discovery Call</span>
+@@@ REPLACE
+data-i18n="stat-free-label">Your First Lesson</span>
+@@@ END
+
+@@@ REPLACE ALL IN: js/i18n.js
+@@@ FIND
+'stat-free':         'Free',
+@@@ REPLACE
+'stat-free':         'Book',
+@@@ END
+
+@@@ REPLACE ALL IN: js/i18n.js
+@@@ FIND
+'stat-free-label':   'Discovery Call',
+@@@ REPLACE
+'stat-free-label':   'Your First Lesson',
+@@@ END
+
+@@@ REPLACE ALL IN: index.html
+@@@ FIND
+data-i18n="form-option-call">Free Discovery Call</option>
+@@@ REPLACE
+data-i18n="form-option-call">Book Your First Lesson</option>
+@@@ END
+
+@@@ REPLACE ALL IN: js/i18n.js
+@@@ FIND
+'form-option-call':        'Free Discovery Call',
+@@@ REPLACE
+'form-option-call':        'Book Your First Lesson',
+@@@ END
+
+@@@ REPLACE ALL IN: index.html, js/i18n.js
+@@@ FIND
+Free 30-Minute Discovery Call
+@@@ REPLACE
+Book Your First Lesson
+@@@ END
+
+@@@ REPLACE ALL IN: index.html
+@@@ FIND
+data-i18n="free-call-text">Let's chat about your goals with no pressure or obligation</p>
+@@@ REPLACE
+data-i18n="free-call-text">Call or email to book your first lesson, or to ask a question. No experience needed.</p>
+@@@ END
+
+@@@ REPLACE ALL IN: js/i18n.js
+@@@ FIND
+'free-call-text':  "Let's chat about your goals with no pressure or obligation",
+@@@ REPLACE
+'free-call-text':  'Call or email to book your first lesson, or to ask a question. No experience needed.',
+@@@ END
+
+@@@ REPLACE ALL IN: index.html, js/i18n.js
+@@@ FIND
+Call anytime for questions or to schedule your free discovery call
+@@@ REPLACE
+Call anytime to book your first lesson or to ask a question
+@@@ END
+
+@@@ REPLACE ALL IN: index.html, js/i18n.js
+@@@ FIND
+Free 30-minute discovery call — call <strong>514-250-8491</strong>.
+@@@ REPLACE
+Call <strong>514-250-8491</strong> to book your first lesson.
+@@@ END
+
+@@@ REPLACE ALL IN: index.html, js/i18n.js
+@@@ FIND
+Free 30-minute discovery call for all new students.
+@@@ REPLACE
+Call or email to book your first lesson, or to ask a question. No experience needed.
+@@@ END
+
+@@@ REPLACE ALL IN: index.html, js/i18n.js
+@@@ FIND
+Is there a free trial or discovery call available?
+@@@ REPLACE
+How do I book a lesson?
+@@@ END
+
+@@@ REPLACE ALL IN: index.html, js/i18n.js
+@@@ FIND
+Yes. Robert offers a <strong>free 30-minute discovery call</strong> to all new students — no pressure, no obligation. Call <strong>514-250-8491</strong> or fill in the contact form to get started.
+@@@ REPLACE
+Call <strong>514-250-8491</strong> or email <strong>seniors@aiwithrobert.com</strong> and we will find a time that works. No experience needed.
+@@@ END
+
+@@@ REPLACE ALL IN: index.html
+@@@ FIND
+AI workshops &middot; Free 30-min discovery call.
+@@@ REPLACE
+AI workshops &middot; Call or email to book your first lesson.
+@@@ END
+
+@@@ REPLACE ALL IN: js/i18n.js
+@@@ FIND
+AI workshops · Free 30-min discovery call.
+@@@ REPLACE
+AI workshops · Call or email to book your first lesson.
+@@@ END
+
+@@@ REPLACE ALL IN: index.html, js/i18n.js
+@@@ FIND
+A <strong>free 30-minute discovery call</strong> is offered to all new students. To book, call
+@@@ REPLACE
+To book your first lesson, call
+@@@ END
+
+@@@ REPLACE ALL IN: index.html, js/i18n.js
+@@@ FIND
+AI workshops also available. Free 30-minute discovery call.
+@@@ REPLACE
+AI workshops also available. Call or email to book your first lesson.
+@@@ END
+
+@@@ REPLACE ALL IN: js/i18n.js
+@@@ FIND
+'Réservez votre appel découverte gratuit'
+@@@ REPLACE
+'Réservez votre première leçon'
+@@@ END
+
+@@@ REPLACE ALL IN: js/i18n.js
+@@@ FIND
+'stat-free':         'Gratuit',
+@@@ REPLACE
+'stat-free':         'Réservez',
+@@@ END
+
+@@@ REPLACE ALL IN: js/i18n.js
+@@@ FIND
+'stat-free-label':   'Appel Découverte',
+@@@ REPLACE
+'stat-free-label':   'Votre première leçon',
+@@@ END
+
+@@@ REPLACE ALL IN: js/i18n.js
+@@@ FIND
+'Appel Découverte Gratuit'
+@@@ REPLACE
+'Réservez votre première leçon'
+@@@ END
+
+@@@ REPLACE ALL IN: js/i18n.js
+@@@ FIND
+'Appel Découverte de 30 Minutes Offert'
+@@@ REPLACE
+'Réservez votre première leçon'
+@@@ END
+
+@@@ REPLACE ALL IN: js/i18n.js
+@@@ FIND
+'Discutons de vos besoins, sans aucun engagement'
+@@@ REPLACE
+'Appelez ou écrivez pour réserver votre première leçon, ou pour poser une question. Aucune expérience requise.'
+@@@ END
+
+@@@ REPLACE ALL IN: js/i18n.js
+@@@ FIND
+Appelez-moi pour toute question ou pour fixer votre appel découverte gratuit
+@@@ REPLACE
+Appelez-moi pour réserver votre première leçon ou pour poser une question
+@@@ END
+
+@@@ REPLACE ALL IN: js/i18n.js
+@@@ FIND
+Appel découverte gratuit au <strong>514-250-8491</strong>.
+@@@ REPLACE
+Appelez le <strong>514-250-8491</strong> pour réserver votre première leçon.
+@@@ END
+
+@@@ REPLACE ALL IN: js/i18n.js
+@@@ FIND
+Appel découverte gratuit de 30 minutes.'
+@@@ REPLACE
+Appelez ou écrivez pour réserver votre première leçon.'
+@@@ END
+
+@@@ REPLACE ALL IN: js/i18n.js
+@@@ FIND
+'Y a-t-il un appel découverte gratuit disponible?'
+@@@ REPLACE
+'Comment réserver une leçon?'
+@@@ END
+
+@@@ REPLACE ALL IN: js/i18n.js
+@@@ FIND
+Oui. Robert offre un <strong>appel découverte gratuit de 30 minutes</strong> à tous les nouveaux élèves. Sans pression ni engagement. Appelez le <strong>514-250-8491</strong> ou remplissez le formulaire de contact.
+@@@ REPLACE
+Appelez le <strong>514-250-8491</strong> ou écrivez à <strong>seniors@aiwithrobert.com</strong> et nous trouverons un moment qui vous convient. Aucune expérience requise.
+@@@ END
+
+@@@ REPLACE ALL IN: js/i18n.js
+@@@ FIND
+Ateliers IA disponibles. Appel découverte gratuit.
+@@@ REPLACE
+Ateliers IA disponibles. Appelez ou écrivez pour réserver votre première leçon.
+@@@ END
+
+@@@ REPLACE ALL IN: js/i18n.js
+@@@ FIND
+Ateliers IA · Appel découverte gratuit 30 min.
+@@@ REPLACE
+Ateliers IA · Appelez ou écrivez pour réserver votre première leçon.
+@@@ END
+
+@@@ REPLACE ALL IN: js/i18n.js
+@@@ FIND
+<strong>Appel découverte gratuit de 30 minutes</strong>. Appelez le
+@@@ REPLACE
+Pour réserver votre première leçon, appelez le
+@@@ END
+
+@@@ REPLACE ALL IN: scripts/articles_data.py
+@@@ FIND
+The first step is a free 30-minute discovery call.
+@@@ REPLACE
+The first step is to get in touch: call or email to book your first lesson or to ask a question.
+@@@ END
+
+@@@ REPLACE ALL IN: scripts/articles_data.py
+@@@ FIND
+La première étape est un appel de découverte gratuit de 30 minutes.
+@@@ REPLACE
+La première étape est de prendre contact : appelez ou écrivez pour réserver votre première leçon ou pour poser une question.
+@@@ END
+
+@@@ REPLACE ALL IN: scripts/articles_data.py
+@@@ FIND
+Book a free 30-minute discovery call.
+@@@ REPLACE
+Call or email to book your first lesson.
+@@@ END
+
+@@@ REPLACE ALL IN: scripts/articles_data.py
+@@@ FIND
+Réservez un appel de découverte gratuit de 30 minutes.
+@@@ REPLACE
+Appelez ou écrivez pour réserver votre première leçon.
+@@@ END
+
+@@@ REPLACE ALL IN: llms.txt
+@@@ FIND
+so readers can book a free discovery call.
+@@@ REPLACE
+so readers can book a first lesson.
+@@@ END
+
+@@@ REPLACE ALL IN: llms.txt
+@@@ FIND
+# Last updated: 2026-12-27
+@@@ REPLACE
+# Last updated: 2027-01-01
+@@@ END
+
+@@@ FILE: llms.txt
+@@@ FIND
+See Seniors tutoring rates: https://seniors.aiwithrobert.com/#pricing
+- Free 30-minute discovery call for all new students (no obligation)
+@@@ REPLACE
+See Seniors tutoring rates: https://seniors.aiwithrobert.com/#pricing
+@@@ END
+
+@@@ APPEND: docs/HISTORY.md
+- 2027-01-01 [Claude]: removed the free 30-minute discovery call offer everywhere on the Seniors site (EN, FR, guides, llms.txt, video transcript text) and replaced it with plain booking wording. Pricing unchanged. The intro video itself still says it until it is re-recorded.
+@@@ END
