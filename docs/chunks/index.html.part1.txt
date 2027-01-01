@@ -25,7 +25,7 @@
       gtag('config', 'G-DM4EY880K2', { site: 'seniors' });
     </script>
     <title>AI with Robert for Seniors — AI Tutoring, Montreal</title>
-    <meta name="description" content="Patient, one-on-one AI tutoring for seniors across Montreal. Learn ChatGPT & online safety. Free 30-min discovery call. 514-250-8491.">
+    <meta name="description" content="Patient, one-on-one AI tutoring for seniors across Montreal. Learn ChatGPT & online safety. Call or email to book your first lesson. 514-250-8491.">
     <meta name="keywords" content="AI tutoring Montreal, AI training Montreal, AI workshops Montreal, technology help seniors Montreal, ChatGPT lessons seniors, AI tutor Montreal, senior tech support Montreal, senior AI classes Montreal, AI tutoring Côte Saint-Luc, online safety seniors, email security training, technology instructor seniors Quebec">
     <meta name="author" content="Robert Simon - AI with Robert">
     <!-- max-snippet:-1 lets Google/Bing quote the page at ANY length. Without it
@@ -52,7 +52,7 @@
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://seniors.aiwithrobert.com/">
     <meta property="og:title" content="AI with Robert for Seniors — AI Tutoring &amp; Technology Training in Montreal">
-    <meta property="og:description" content="Patient, personalized AI tutoring and technology training for seniors in Montreal. Robert Simon teaches ChatGPT, online safety, and internet skills. Free discovery call. 514-250-8491.">
+    <meta property="og:description" content="Patient, personalized AI tutoring and technology training for seniors in Montreal. Robert Simon teaches ChatGPT, online safety, and internet skills. Call or email to book your first lesson. 514-250-8491.">
     <meta property="og:image" content="https://seniors.aiwithrobert.com/og-share-1200x630.png">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
@@ -264,7 +264,7 @@
       "thumbnailUrl": "https://i.ytimg.com/vi/508rtYini-w/maxresdefault.jpg",
       "uploadDate": "2026-11-24T12:00:00-05:00",
       "duration": "PT48S",
-      "transcript": "AI with Robert. AI and technology training for seniors in Montréal. Patient, personalized AI tutoring. Step by step, no jargon, and no tech experience needed. Learn ChatGPT and AI, internet safety, email security, and your smartphone, with confidence. Choose one-on-one tutoring or a small group workshop, in person or online, in English or French. I'm Robert Simon, an AI tutor serving seniors across all of Montréal, including Côte Saint-Luc, Hampstead, NDG, and Westmount. Book a free discovery call. 514-250-8491. Or visit seniors.aiwithrobert.com.",
+      "transcript": "AI with Robert. AI and technology training for seniors in Montréal. Patient, personalized AI tutoring. Step by step, no jargon, and no tech experience needed. Learn ChatGPT and AI, internet safety, email security, and your smartphone, with confidence. Choose one-on-one tutoring or a small group workshop, in person or online, in English or French. I'm Robert Simon, an AI tutor serving seniors across all of Montréal, including Côte Saint-Luc, Hampstead, NDG, and Westmount. 514-250-8491. Or visit seniors.aiwithrobert.com.",
       "embedUrl": "https://www.youtube-nocookie.com/embed/508rtYini-w",
       "contentUrl": "https://www.youtube.com/watch?v=508rtYini-w",
       "inLanguage": "en",
@@ -351,7 +351,7 @@
           "name": "How much does senior AI tutoring cost in Montreal?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Free 30-min discovery call. See Seniors tutoring rates: https://seniors.aiwithrobert.com/#pricing"
+            "text": "Call or email to book your first lesson. See Seniors tutoring rates: https://seniors.aiwithrobert.com/#pricing"
           }
         },
         {
@@ -382,7 +382,7 @@
       "@id": "https://seniors.aiwithrobert.com/",
       "url": "https://seniors.aiwithrobert.com/",
       "name": "AI with Robert for Seniors — AI Tutoring and Technology Training in Montreal",
-      "description": "Patient, one-on-one AI tutoring and technology training for seniors across Montreal, Quebec. Learn ChatGPT, online safety, and essential digital skills with Robert Simon. Free 30-minute discovery call. 514-250-8491.",
+      "description": "Patient, one-on-one AI tutoring and technology training for seniors across Montreal, Quebec. Learn ChatGPT, online safety, and essential digital skills with Robert Simon. Call or email to book your first lesson. 514-250-8491.",
       "inLanguage": "en",
       "isPartOf": {
         "@id": "https://seniors.aiwithrobert.com/#website"

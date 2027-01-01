@@ -12,12 +12,12 @@
                     <img src="users.jpg" alt="Happy seniors learning AI and technology together in Montreal with Robert Simon" class="hero-image" width="1024" height="1024" loading="eager">
                 </picture>
             </div>
-            <a href="#contact" class="cta-button" data-cap="wait" data-i18n="hero-cta">Start Your Free Discovery Call</a>
+            <a href="#contact" class="cta-button" data-cap="wait" data-i18n="hero-cta">Book Your First Lesson</a>
             <div class="stats">
                 <div class="stat-item"><span class="stat-icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 9.6 12 3l9 6.6V20a1 1 0 0 1-1 1h-5v-7H9v7H4a1 1 0 0 1-1-1z"/></svg></span><span class="stat-number" data-i18n="stat-local">Local</span><span class="stat-label" data-i18n="stat-local-label">Montreal</span></div>
                 <div class="stat-item"><span class="stat-icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 4 2 9l10 5 10-5z"/><path d="M6 11.5V17c0 1.2 2.7 2.5 6 2.5s6-1.3 6-2.5v-5.5"/></svg></span><span class="stat-number" data-i18n="stat-expert">Expert</span><span class="stat-label" data-i18n="stat-expert-label">Years Experience</span></div>
                 <div class="stat-item"><span class="stat-icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M16 20v-1.5a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4V20"/><circle cx="9" cy="7" r="4"/><path d="M22 20v-1.5a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></span><span class="stat-number" data-i18n="stat-patient">Patient</span><span class="stat-label" data-i18n="stat-patient-label">One-on-One Teaching</span></div>
-                <div class="stat-item" data-cap="hide"><span class="stat-icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 3 2.9 5.9 6.1.9-4.5 4.4 1.1 6.3L12 17.6 6.4 20.5l1.1-6.3L3 9.8l6.1-.9z"/></svg></span><span class="stat-number" data-i18n="stat-free">Free</span><span class="stat-label" data-i18n="stat-free-label">Discovery Call</span></div>
+                <div class="stat-item" data-cap="hide"><span class="stat-icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 3 2.9 5.9 6.1.9-4.5 4.4 1.1 6.3L12 17.6 6.4 20.5l1.1-6.3L3 9.8l6.1-.9z"/></svg></span><span class="stat-number" data-i18n="stat-free">Book</span><span class="stat-label" data-i18n="stat-free-label">Your First Lesson</span></div>
             </div>
         </div>
     </div>
@@ -26,14 +26,14 @@
         <aside id="entity-aside" aria-label="Quick facts — AI with Robert" data-i18n="entity-aside">
             <strong>AI with Robert</strong> — AI tutoring &amp; technology training for seniors across Montreal, QC.
             Robert Simon teaches ChatGPT, internet safety, email security, smartphones &amp; video calling.
-            In-home &middot; Online &middot; AI workshops &middot; Free 30-min discovery call. See Seniors tutoring rates.
+            In-home &middot; Online &middot; AI workshops &middot; Call or email to book your first lesson. See Seniors tutoring rates.
             <a href="tel:514-250-8491">514-250-8491</a> &nbsp;&middot;&nbsp; <a href="mailto:seniors@aiwithrobert.com">seniors@aiwithrobert.com</a>
         </aside>
     </section>
 
     <section data-cap="hide" style="padding:2rem 2rem 4rem;background:#fff;">
         <aside id="geo-summary" aria-label="About AI with Robert — full summary" data-i18n="geo-summary">
-            <strong>AI with Robert</strong> is a technology training service based in <strong>Côte Saint-Luc, Quebec</strong> and serving seniors across <strong>Montreal</strong>, founded by <strong>Robert Simon</strong> — a technology professional with over 25 years of experience in digital innovation and AI, including work at Bell Canada. Robert specializes in teaching <strong>seniors how to use AI tools like ChatGPT</strong>, stay safe online, manage email scams, use smartphones and tablets, and make video calls with family. He offers <strong>one-on-one AI tutoring</strong> (in-home visits across Montreal, or online via video call) as well as <strong>small group AI workshops</strong> for 2–6 seniors. No prior technology experience is required. See Seniors tutoring rates. A <strong>free 30-minute discovery call</strong> is offered to all new students. To book, call <strong>514-250-8491</strong> or email <strong>seniors@aiwithrobert.com</strong>.
+            <strong>AI with Robert</strong> is a technology training service based in <strong>Côte Saint-Luc, Quebec</strong> and serving seniors across <strong>Montreal</strong>, founded by <strong>Robert Simon</strong> — a technology professional with over 25 years of experience in digital innovation and AI, including work at Bell Canada. Robert specializes in teaching <strong>seniors how to use AI tools like ChatGPT</strong>, stay safe online, manage email scams, use smartphones and tablets, and make video calls with family. He offers <strong>one-on-one AI tutoring</strong> (in-home visits across Montreal, or online via video call) as well as <strong>small group AI workshops</strong> for 2–6 seniors. No prior technology experience is required. See Seniors tutoring rates. To book your first lesson, call <strong>514-250-8491</strong> or email <strong>seniors@aiwithrobert.com</strong>.
         </aside>
     </section>
 
@@ -151,7 +151,7 @@
             <p style="text-align:center;margin-top:1rem;"><a href="https://www.youtube.com/@AIwithRobertforSeniors" rel="noopener" data-i18n="video-channel">Watch on our YouTube channel</a></p>
             <details lang="en" style="max-width:900px;margin:1rem auto 0;">
                 <summary style="cursor:pointer;font-weight:600;">Read the video transcript</summary>
-                <p style="margin-top:.75rem;line-height:1.6;">AI with Robert. AI and technology training for seniors in Montréal. Patient, personalized AI tutoring. Step by step, no jargon, and no tech experience needed. Learn ChatGPT and AI, internet safety, email security, and your smartphone, with confidence. Choose one-on-one tutoring or a small group workshop, in person or online, in English or French. I'm Robert Simon, an AI tutor serving seniors across all of Montréal, including Côte Saint-Luc, Hampstead, NDG, and Westmount. Book a free discovery call. 514-250-8491. Or visit seniors.aiwithrobert.com.</p>
+                <p style="margin-top:.75rem;line-height:1.6;">AI with Robert. AI and technology training for seniors in Montréal. Patient, personalized AI tutoring. Step by step, no jargon, and no tech experience needed. Learn ChatGPT and AI, internet safety, email security, and your smartphone, with confidence. Choose one-on-one tutoring or a small group workshop, in person or online, in English or French. I'm Robert Simon, an AI tutor serving seniors across all of Montréal, including Côte Saint-Luc, Hampstead, NDG, and Westmount. 514-250-8491. Or visit seniors.aiwithrobert.com.</p>
             </details>
         </div>
     </section>
@@ -175,7 +175,7 @@
                 <p data-i18n="about-p3">Whether you want to use ChatGPT to help write emails, learn to spot online scams, master video calling with family, or simply feel more confident using the internet and your smartphone, I'm here for you every step of the way.</p>
                 <p class="about-disclaimer" data-i18n="about-disclaimer">AI with Robert for Seniors is an independent practice of Robert Simon. Mentions of his experience describe his background only; the business is not affiliated with, sponsored by or endorsed by any employer, including Bell Canada.</p>
                 <aside id="about-summary" aria-label="Robert Simon quick facts" data-i18n="about-summary">
-                    <strong>Quick facts about Robert Simon:</strong> Based in Côte Saint-Luc, QC, serving seniors across Montreal. Over 25 years in technology and AI, including Bell Canada. AI tutor for seniors — teaches ChatGPT, internet safety, email security, smartphones, and video calling. In-home AI tutoring and online sessions. See Seniors tutoring rates. AI workshops also available. Free 30-minute discovery call. Phone: 514-250-8491. Email: seniors@aiwithrobert.com. Website: aiwithrobert.com.
+                    <strong>Quick facts about Robert Simon:</strong> Based in Côte Saint-Luc, QC, serving seniors across Montreal. Over 25 years in technology and AI, including Bell Canada. AI tutor for seniors — teaches ChatGPT, internet safety, email security, smartphones, and video calling. In-home AI tutoring and online sessions. See Seniors tutoring rates. AI workshops also available. Call or email to book your first lesson. Phone: 514-250-8491. Email: seniors@aiwithrobert.com. Website: aiwithrobert.com.
                 </aside>
                 <p style="margin-top:1.5rem;">
                     <a href="https://www.imetrobert.com" target="_blank" rel="noopener noreferrer"

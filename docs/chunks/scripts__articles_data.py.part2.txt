@@ -52,7 +52,7 @@
 <h2>Learning the words with someone beside you</h2>
 <p>Many people find these words click faster when they try them on their own device with a patient person next to them. That is what AI with Robert for Seniors offers, at home or online, in English and French.</p>
 """,
-    cta="Want to try these words in practice? Book a free 30-minute discovery call.",
+    cta="Want to try these words in practice? Call or email to book your first lesson.",
     related=["safe", "expect"],
     faq=[("What is a prompt in AI?", "A prompt is what you type or say to a chatbot: your question or request, such as asking it to explain a bill in simple words."),
          ("What is an AI hallucination?", "It is when a chatbot gives an answer that sounds sure but is wrong or made up. That is why anything important should be checked in a second place.")],
@@ -107,7 +107,7 @@
 <h2>Apprivoiser les mots avec quelqu’un à vos côtés</h2>
 <p>Beaucoup de gens trouvent que ces mots deviennent clairs plus vite quand ils les essaient sur leur propre appareil, avec une personne patiente à côté. C’est ce que propose AI with Robert pour aînés, à domicile ou en ligne, en français et en anglais.</p>
 """,
-    cta="Envie d’essayer ces mots en pratique? Réservez un appel de découverte gratuit de 30 minutes.",
+    cta="Envie d’essayer ces mots en pratique? Appelez ou écrivez pour réserver votre première leçon.",
     related=["safe", "expect"],
     faq=[("Qu’est-ce qu’une requête (prompt) en IA?", "C’est ce que vous écrivez ou dites à un agent conversationnel : votre question ou votre demande, par exemple lui demander d’expliquer une facture en mots simples."),
          ("Qu’est-ce qu’une hallucination de l’IA?", "C’est quand un agent conversationnel donne une réponse qui semble sûre mais qui est fausse ou inventée. C’est pourquoi tout ce qui est important doit être vérifié ailleurs.")],
