@@ -87,7 +87,7 @@ function setLanguage(lang) {
     // search engines truncate them and Bing flags an SEO error.
     document.title = 'AI with Robert pour aînés — Tutorat IA, Montréal';
     document.querySelector('meta[name="description"]').setAttribute('content',
-      'Tutorat IA pour aînés partout à Montréal. Apprenez ChatGPT et la sécurité en ligne, à votre rythme. Appel découverte gratuit. 514-250-8491.');
+      'Tutorat IA pour aînés partout à Montréal. Apprenez ChatGPT et la sécurité en ligne, à votre rythme. Réservez votre première leçon. 514-250-8491.');
     document.documentElement.lang = 'fr';
   } else {
     // Must stay byte-identical to the <title>/<meta name="description"> in
@@ -95,7 +95,7 @@ function setLanguage(lang) {
     // crawlers that render JS see different metadata than those that don't.
     document.title = 'AI with Robert for Seniors — AI Tutoring, Montreal';
     document.querySelector('meta[name="description"]').setAttribute('content',
-      'Patient, one-on-one AI tutoring for seniors across Montreal. Learn ChatGPT & online safety. Free 30-min discovery call. 514-250-8491.');
+      'Patient, one-on-one AI tutoring for seniors across Montreal. Learn ChatGPT & online safety. Call or email to book your first lesson. 514-250-8491.');
     document.documentElement.lang = 'en';
   }
 

@@ -33,3 +33,4 @@ seniors.aiwithrobert.com (repo imetrobert/aiwithrobert): bilingual EN/FR static 
 - 2026-12-28: added the LinkedIn company page to the Seniors business's own sameAs list, to match the Business site and the hub.
 
 - 2026-12-30 [Instinct]: added the "Decisions and history" pointer above to CLAUDE.md, the same line the other five repos already carry, so a change starts by reading docs/HISTORY.md instead of re-deciding something already settled. No other file touched.
+- 2027-01-01 [Claude]: removed the free 30-minute discovery call offer everywhere on the Seniors site (EN, FR, guides, llms.txt, video transcript text) and replaced it with plain booking wording. Pricing unchanged. The intro video itself still says it until it is re-recorded.

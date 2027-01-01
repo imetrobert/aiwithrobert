@@ -37,7 +37,7 @@ ARTICLES = [
 <h2>Learning with someone beside you</h2>
 <p>Many people feel more at ease trying these tools with a patient person next to them, on their own device, at their own pace. That is what AI with Robert for Seniors offers, at home or online, in English and French.</p>
 """,
-    cta="Want to try it with someone beside you? Book a free 30-minute discovery call.",
+    cta="Want to try it with someone beside you? Call or email to book your first lesson.",
     related=["expect", "vs", "glossary"],
     faq=[("Is ChatGPT safe for seniors to use?", "It can be, with good habits. No AI tool is risk-free, and none can guarantee it will spot a scam. Avoid sharing passwords, banking details or identity numbers, and check important answers in a second place."),
          ("What should seniors never tell an AI chatbot?", "Passwords, banking and card details, and identity numbers such as a social insurance number. Treat a chat like a conversation in a public place.")],
@@ -70,7 +70,7 @@ ARTICLES = [
 <h2>Apprendre avec quelqu’un à vos côtés</h2>
 <p>Beaucoup de gens se sentent plus à l’aise d’essayer ces outils avec une personne patiente à côté d’eux, sur leur propre appareil, à leur rythme. C’est ce qu’offre AI with Robert pour aînés, à domicile ou en ligne, en français et en anglais.</p>
 """,
-    cta="Envie d’essayer avec quelqu’un à vos côtés? Réservez un appel de découverte gratuit de 30 minutes.",
+    cta="Envie d’essayer avec quelqu’un à vos côtés? Appelez ou écrivez pour réserver votre première leçon.",
     related=["expect", "vs", "glossary"],
     faq=[("ChatGPT est-il sécuritaire pour les aînés?", "Il peut l’être, avec de bonnes habitudes. Aucun outil d’IA n’est sans risque, et aucun ne peut garantir qu’il repérera une arnaque. Évitez de partager mots de passe, renseignements bancaires ou numéros d’identité, et vérifiez les réponses importantes à une deuxième source."),
          ("Que ne faut-il jamais dire à un robot conversationnel?", "Les mots de passe, les renseignements bancaires et de carte, et les numéros d’identité comme le numéro d’assurance sociale. Considérez une conversation comme un échange dans un lieu public.")],
@@ -98,9 +98,9 @@ ARTICLES = [
 <h2>Small groups are available too</h2>
 <p>Some people prefer to learn alongside a friend or neighbour. Small group sessions are typically two to four people, six at most.</p>
 <h2>How to begin</h2>
-<p>The first step is a free 30-minute discovery call. We talk about what you want to learn, how you prefer to learn, and whether a session at home or online suits you better. There is no obligation.</p>
+<p>The first step is to get in touch: call or email to book your first lesson or to ask a question. We talk about what you want to learn, how you prefer to learn, and whether a session at home or online suits you better. There is no obligation.</p>
 """,
-    cta="Ready to talk it through? Book a free 30-minute discovery call.",
+    cta="Ready to talk it through? Call or email to book your first lesson.",
     related=["safe", "vs", "glossary"],
     faq=[("How does a first AI tutoring session work for a senior?", "It starts with a conversation about your goals. Lessons are one-on-one, on your own device and at your own pace, in plain language, practising on things that matter to you."),
          ("Can seniors learn AI in a small group?", "Yes. Small group sessions are typically two to four people, six at most.")],
@@ -125,9 +125,9 @@ ARTICLES = [
 <h2>Les petits groupes sont aussi possibles</h2>
 <p>Certaines personnes préfèrent apprendre avec une amie ou un voisin. Les séances en petit groupe réunissent généralement de deux à quatre personnes, six au maximum.</p>
 <h2>Comment commencer</h2>
-<p>La première étape est un appel de découverte gratuit de 30 minutes. Nous parlons de ce que vous voulez apprendre, de votre façon d’apprendre et de ce qui vous convient le mieux, une séance à domicile ou en ligne. Aucun engagement.</p>
+<p>La première étape est de prendre contact : appelez ou écrivez pour réserver votre première leçon ou pour poser une question. Nous parlons de ce que vous voulez apprendre, de votre façon d’apprendre et de ce qui vous convient le mieux, une séance à domicile ou en ligne. Aucun engagement.</p>
 """,
-    cta="Prêt à en discuter? Réservez un appel de découverte gratuit de 30 minutes.",
+    cta="Prêt à en discuter? Appelez ou écrivez pour réserver votre première leçon.",
     related=["safe", "vs", "glossary"],
     faq=[("Comment se déroule une première séance avec un tuteur en IA?", "Elle commence par une conversation sur vos objectifs. Les leçons sont individuelles, sur votre propre appareil et à votre rythme, en langage simple, avec de la pratique sur ce qui compte pour vous."),
          ("Peut-on apprendre l’IA en petit groupe?", "Oui. Les séances en petit groupe réunissent généralement de deux à quatre personnes, six au maximum.")],
@@ -161,7 +161,7 @@ ARTICLES = [
 <h2>Try both side by side</h2>
 <p>The easiest way to feel the difference is to ask the same question in both and compare. In a session we do that together, using questions from your own day.</p>
 """,
-    cta="Want to try both with a patient guide? Book a free 30-minute discovery call.",
+    cta="Want to try both with a patient guide? Call or email to book your first lesson.",
     related=["safe", "expect", "glossary"],
     faq=[("What is the difference between ChatGPT and Google?", "Google shows a list of websites so you can judge the sources yourself. ChatGPT writes a conversational answer and can explain, draft and brainstorm, but its answers can be wrong and should be checked."),
          ("Should seniors use ChatGPT or Google?", "For facts that change, such as hours, prices and news, start with a search and open an official source. For explaining or writing something, ChatGPT can help, but check anything important.")],
@@ -192,7 +192,7 @@ ARTICLES = [
 <h2>Essayez les deux côte à côte</h2>
 <p>La façon la plus simple de sentir la différence est de poser la même question aux deux et de comparer. Pendant une séance, nous le faisons ensemble, avec des questions tirées de votre quotidien.</p>
 """,
-    cta="Envie d’essayer les deux avec un guide patient? Réservez un appel de découverte gratuit de 30 minutes.",
+    cta="Envie d’essayer les deux avec un guide patient? Appelez ou écrivez pour réserver votre première leçon.",
     related=["safe", "expect", "glossary"],
     faq=[("Quelle est la différence entre ChatGPT et Google?", "Google affiche une liste de sites pour que vous jugiez vous-même les sources. ChatGPT rédige une réponse sous forme de conversation et peut expliquer, rédiger et proposer des idées, mais ses réponses peuvent être fausses et doivent être vérifiées."),
          ("Les aînés devraient-ils utiliser ChatGPT ou Google?", "Pour les faits qui changent, comme les heures, les prix et les nouvelles, commencez par une recherche et ouvrez une source officielle. Pour expliquer ou rédiger quelque chose, ChatGPT peut aider, mais vérifiez ce qui est important.")],
@@ -308,7 +308,7 @@ ARTICLES = [
 <h2>Learning the words with someone beside you</h2>
 <p>Many people find these words click faster when they try them on their own device with a patient person next to them. That is what AI with Robert for Seniors offers, at home or online, in English and French.</p>
 """,
-    cta="Want to try these words in practice? Book a free 30-minute discovery call.",
+    cta="Want to try these words in practice? Call or email to book your first lesson.",
     related=["safe", "expect"],
     faq=[("What is a prompt in AI?", "A prompt is what you type or say to a chatbot: your question or request, such as asking it to explain a bill in simple words."),
          ("What is an AI hallucination?", "It is when a chatbot gives an answer that sounds sure but is wrong or made up. That is why anything important should be checked in a second place.")],
@@ -363,7 +363,7 @@ ARTICLES = [
 <h2>Apprivoiser les mots avec quelqu’un à vos côtés</h2>
 <p>Beaucoup de gens trouvent que ces mots deviennent clairs plus vite quand ils les essaient sur leur propre appareil, avec une personne patiente à côté. C’est ce que propose AI with Robert pour aînés, à domicile ou en ligne, en français et en anglais.</p>
 """,
-    cta="Envie d’essayer ces mots en pratique? Réservez un appel de découverte gratuit de 30 minutes.",
+    cta="Envie d’essayer ces mots en pratique? Appelez ou écrivez pour réserver votre première leçon.",
     related=["safe", "expect"],
     faq=[("Qu’est-ce qu’une requête (prompt) en IA?", "C’est ce que vous écrivez ou dites à un agent conversationnel : votre question ou votre demande, par exemple lui demander d’expliquer une facture en mots simples."),
          ("Qu’est-ce qu’une hallucination de l’IA?", "C’est quand un agent conversationnel donne une réponse qui semble sûre mais qui est fausse ou inventée. C’est pourquoi tout ce qui est important doit être vérifié ailleurs.")],

@@ -58,7 +58,7 @@ ENTRY_RE = re.compile(
 # keeps these byte-identical to the copies in js/language.js.
 FR_TITLE = "AI with Robert pour aînés — Tutorat IA, Montréal"
 FR_DESC = ("Tutorat IA pour aînés partout à Montréal. Apprenez ChatGPT "
-           "et la sécurité en ligne, à votre rythme. Appel découverte gratuit. "
+           "et la sécurité en ligne, à votre rythme. Réservez votre première leçon. "
            "514-250-8491.")
 FR_KEYWORDS = ("tutorat IA Montréal, formation IA Montréal, ateliers IA "
                "Montréal, aide technologique aînés Montréal, cours ChatGPT "
@@ -69,7 +69,7 @@ FR_OG_TITLE = ("AI with Robert pour aînés — Tutorat IA et Formation "
                "Technologique à Montréal")
 FR_OG_DESC = ("Tutorat IA patient et personnalisé pour aînés à Montréal. Robert "
               "Simon enseigne ChatGPT, la sécurité en ligne et les compétences "
-              "numériques. Appel découverte gratuit. 514-250-8491.")
+              "numériques. Réservez votre première leçon. 514-250-8491.")
 
 
 # ── HTML scanning helpers (stdlib only — no bs4/lxml dependency) ────────────
